@@ -371,6 +371,79 @@
   transition: border-color 0.35s ease, box-shadow 0.45s var(--ease-silk), transform 0.3s var(--ease-silk);
 }
 
+/* Fit full storybook cards + header cleanly inside ANY laptop screen at 100% zoom */
+@media (min-width: 1024px) {
+  #servicesPinWrap {
+    height: 100svh;
+    min-height: 540px;
+    padding-top: 84px !important;
+    padding-bottom: 24px !important;
+    justify-content: center;
+  }
+
+  #servicesPinWrap .services-header-row {
+    margin-bottom: clamp(12px, 2svh, 24px) !important;
+  }
+
+  #servicesPinWrap h2 {
+    font-size: clamp(1.9rem, 3.8svh, 3rem) !important;
+    margin-top: 0.45rem !important;
+  }
+
+  #servicesPinWrap .services-sub {
+    font-size: clamp(0.84rem, 1.45svh, 0.96rem) !important;
+    margin-top: 0.4rem !important;
+  }
+
+  #servicesPinWrap .services-prog-wrap {
+    margin-bottom: clamp(16px, 2.6svh, 30px) !important;
+  }
+
+  #servicesTrack {
+    gap: clamp(16px, 1.6vw, 24px) !important;
+  }
+
+  .therapy-card {
+    width: clamp(292px, 23.5vw, 355px) !important;
+    min-height: 0 !important;
+    height: clamp(285px, 47svh, 380px) !important;
+    padding: clamp(20px, 2.5svh, 28px) !important;
+    border-radius: 1.5rem !important;
+  }
+
+  .therapy-card > div > div:first-child {
+    margin-bottom: clamp(12px, 1.9svh, 22px) !important;
+  }
+
+  .therapy-card > div > div:first-child > span:first-child {
+    width: clamp(42px, 5svh, 52px) !important;
+    height: clamp(42px, 5svh, 52px) !important;
+    border-radius: 0.9rem !important;
+  }
+
+  .therapy-card > div > div:first-child > span:first-child svg {
+    width: clamp(20px, 2.4svh, 25px) !important;
+    height: clamp(20px, 2.4svh, 25px) !important;
+  }
+
+  .therapy-card h3 {
+    font-size: clamp(1.18rem, 2.2svh, 1.55rem) !important;
+    margin-top: 0.65rem !important;
+    line-height: 1.2 !important;
+  }
+
+  .therapy-card p {
+    font-size: clamp(0.8rem, 1.35svh, 0.92rem) !important;
+    line-height: 1.55 !important;
+    margin-top: 0.55rem !important;
+  }
+
+  .therapy-card > a {
+    margin-top: auto !important;
+    padding-top: 0.85rem !important;
+  }
+}
+
 .therapy-card::before {
   content: "";
   position: absolute;

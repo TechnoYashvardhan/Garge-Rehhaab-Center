@@ -585,7 +585,7 @@ function setupScrollChoreography() {
     const stepEl = document.getElementById('therapyStepNow');
     if (!wrap || !track) return;
 
-    const getScrollAmount = () => Math.max(0, track.scrollWidth - window.innerWidth + 80);
+    const getScrollAmount = () => Math.max(0, track.scrollWidth - window.innerWidth + 48);
 
     gsap.to(track, {
       x: () => -getScrollAmount(),
