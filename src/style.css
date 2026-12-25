@@ -302,9 +302,9 @@
 
 .hero-overlay-grad {
   background:
-    radial-gradient(ellipse 75% 60% at 18% 82%, rgba(45, 122, 109, 0.34), transparent 65%),
-    radial-gradient(ellipse 60% 50% at 88% 22%, rgba(229, 169, 59, 0.16), transparent 60%),
-    linear-gradient(125deg, rgba(8, 18, 29, 0.9) 0%, rgba(13, 27, 42, 0.72) 52%, rgba(13, 35, 38, 0.62) 100%);
+    radial-gradient(ellipse 75% 60% at 18% 82%, rgba(45, 122, 109, 0.32), transparent 65%),
+    radial-gradient(ellipse 60% 50% at 88% 22%, rgba(229, 169, 59, 0.2), transparent 60%),
+    linear-gradient(135deg, rgba(8, 18, 29, 0.78) 0%, rgba(13, 27, 42, 0.56) 52%, rgba(13, 35, 38, 0.5) 100%);
 }
 
 /* Scroll cue line */
@@ -528,7 +528,7 @@
 
 /* ── Mobile-Only Chapter Floating Pill ── */
 .mobile-chapter-pill {
-  bottom: calc(4.75rem + env(safe-area-inset-bottom));
+  bottom: calc(5.25rem + env(safe-area-inset-bottom));
 }
 
 /* ── Lightbox Modal ── */

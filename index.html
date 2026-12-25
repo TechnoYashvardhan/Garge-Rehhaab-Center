@@ -139,23 +139,23 @@
 
     <!-- ═══════ HERO: CINEMATIC SANCTUARY OPENING ═══════ -->
     <section id="hero" data-nav-theme="dark"
-      class="relative min-h-[100svh] w-full flex flex-col justify-end lg:justify-center overflow-hidden bg-navy-deep text-white pt-28 pb-28 lg:py-28">
+      class="relative isolate min-h-[100svh] w-full flex flex-col justify-center overflow-hidden bg-navy-deep text-white pt-24 pb-28 sm:pt-28 lg:py-28">
       <!-- Video Background with Parallax Wrapper -->
-      <div class="absolute inset-0 -z-20 overflow-hidden">
-        <video id="heroVideo" class="h-full w-full object-cover scale-105 opacity-70" autoplay muted loop playsinline preload="metadata">
+      <div class="absolute inset-0 z-0 overflow-hidden">
+        <video id="heroVideo" class="h-full w-full object-cover scale-105 opacity-80" autoplay muted loop playsinline preload="auto">
           <source src="./media/videos/hero-background.mp4" type="video/mp4" />
         </video>
       </div>
       <!-- Warm Twilight Sanctuary Gradient -->
-      <div class="hero-overlay-grad absolute inset-0 -z-10" aria-hidden="true"></div>
+      <div class="hero-overlay-grad absolute inset-0 z-[1]" aria-hidden="true"></div>
 
       <!-- Interactive Sensory Orbs drifting with cursor -->
-      <div class="hero-orb -top-24 right-[8%] h-80 w-80 bg-marigold/20" data-parallax-orb="0.04" aria-hidden="true"></div>
-      <div class="hero-orb bottom-[12%] -left-16 h-96 w-96 bg-sage-lt/25" data-parallax-orb="-0.03" aria-hidden="true"></div>
-      <div class="hero-orb top-[38%] left-[44%] h-64 w-64 bg-lavender/15" data-parallax-orb="0.025" aria-hidden="true"></div>
+      <div class="hero-orb z-[2] -top-24 right-[8%] h-80 w-80 bg-marigold/25" data-parallax-orb="0.04" aria-hidden="true"></div>
+      <div class="hero-orb z-[2] bottom-[12%] -left-16 h-96 w-96 bg-sage-lt/28" data-parallax-orb="-0.03" aria-hidden="true"></div>
+      <div class="hero-orb z-[2] top-[38%] left-[44%] h-64 w-64 bg-lavender/20" data-parallax-orb="0.025" aria-hidden="true"></div>
 
       <!-- Subtle Living Botanical Thread SVG in Hero -->
-      <svg class="pointer-events-none absolute right-0 bottom-0 h-[78%] w-auto opacity-25 hidden md:block" viewBox="0 0 420 560" fill="none" aria-hidden="true">
+      <svg class="pointer-events-none absolute right-0 bottom-0 z-[2] h-[78%] w-auto opacity-30 hidden md:block" viewBox="0 0 420 560" fill="none" aria-hidden="true">
         <path id="heroGuidingPath" d="M420 520 C 310 470, 260 360, 290 250 C 320 140, 210 90, 90 120 C 40 132, 20 80, 10 30"
           stroke="url(#heroPathGrad)" stroke-width="2" stroke-linecap="round" />
         <circle cx="290" cy="250" r="5" fill="#F6CB6E" class="hero-node" />
@@ -171,9 +171,9 @@
 
       <div class="relative z-10 mx-auto w-full max-w-7xl px-6 lg:px-10">
         <div class="max-w-4xl">
-          <div class="hero-stagger mb-5 inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/10 px-4 py-1.5 backdrop-blur-md">
-            <span class="h-2 w-2 rounded-full bg-marigold-lt shadow-[0_0_12px_#F6CB6E]"></span>
-            <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-marigold-lt" data-i18n="heroTagline">Est. 2005 · Agra · Specialized Pediatric Therapy</span>
+          <div class="hero-stagger mb-5 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 backdrop-blur-md">
+            <span class="h-2 w-2 shrink-0 rounded-full bg-marigold-lt shadow-[0_0_12px_#F6CB6E]"></span>
+            <span class="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.14em] sm:tracking-[0.22em] text-marigold-lt" data-i18n="heroTagline">Est. 2005 · Agra · Specialized Pediatric Therapy</span>
           </div>
 
           <p class="hero-stagger mb-3 font-sans text-xs sm:text-sm font-semibold uppercase tracking-[0.34em] text-sage-lt" data-i18n="heroSubtitle">
@@ -199,12 +199,28 @@
             </a>
 
             <a href="#services" data-magnetic
-              class="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-full border border-white/30 bg-white/5 px-7 py-4 text-sm font-semibold text-white backdrop-blur-sm transition hover:border-white/70 hover:bg-white/15">
+              class="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-full border border-white/30 bg-white/10 px-7 py-4 text-sm font-semibold text-white backdrop-blur-sm transition hover:border-white/70 hover:bg-white/20">
               <span data-i18n="heroSecondaryCta">Explore Therapies</span>
               <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
                 <path d="M12 5v14" /><path d="m19 12-7 7-7-7" />
               </svg>
             </a>
+          </div>
+
+          <!-- Compact Hero Trust Bar (Mobile & Tablet balance) -->
+          <div class="hero-stagger mt-9 grid grid-cols-3 gap-3 border-t border-white/15 pt-5 lg:hidden">
+            <div>
+              <p class="font-display text-2xl font-semibold text-marigold-lt leading-none">350+</p>
+              <p class="mt-1 text-[10px] font-medium uppercase tracking-wider text-white/65" data-i18n="stat1Label">Children Transformed</p>
+            </div>
+            <div class="border-l border-white/15 pl-3">
+              <p class="font-display text-2xl font-semibold text-white leading-none">20+</p>
+              <p class="mt-1 text-[10px] font-medium uppercase tracking-wider text-white/65" data-i18n="stat2Label">Years of Excellence</p>
+            </div>
+            <div class="border-l border-white/15 pl-3">
+              <p class="font-display text-2xl font-semibold text-sage-lt leading-none">7</p>
+              <p class="mt-1 text-[10px] font-medium uppercase tracking-wider text-white/65" data-i18n="stat4Label">Specialized Therapies</p>
+            </div>
           </div>
         </div>
       </div>
@@ -1062,7 +1078,7 @@
     </section>
 
     <!-- ═══════ CONTACT & VISIT US ═══════ -->
-    <section id="contact" data-nav-theme="light" class="bg-linen py-20 lg:py-28">
+    <section id="contact" data-nav-theme="light" class="bg-linen pt-16 pb-14 lg:py-28">
       <div class="mx-auto max-w-7xl px-6 lg:px-10">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-up">
           <div class="max-w-2xl">
@@ -1156,11 +1172,20 @@
           </div>
         </div>
 
-        <!-- Google Maps Embed -->
-        <div class="mt-8 reveal-up overflow-hidden rounded-[2rem] border border-clay bg-white shadow-lift">
-          <iframe src="https://maps.google.com/maps?q=27.201323,77.948532&z=16&output=embed"
-            class="block h-[300px] sm:h-[400px] w-full border-0" allowfullscreen loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade" title="Garge Rehhaab Center Location"></iframe>
+        <!-- Google Maps Embed (Explicit full-bleed sizing; no transform ancestor to prevent iframe clipping) -->
+        <div class="relative mt-8 h-[340px] sm:h-[420px] lg:h-[460px] w-full overflow-hidden rounded-[2rem] border border-clay bg-sand shadow-lift">
+          <iframe
+            src="https://maps.google.com/maps?q=27.201323,77.948532&z=16&output=embed"
+            width="100%"
+            height="100%"
+            style="position:absolute;inset:0;width:100%;height:100%;border:0;display:block;"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Garge Rehhaab Center Location"></iframe>
+          <a href="https://maps.google.com/?q=27.201323,77.948532" target="_blank" rel="noopener noreferrer"
+            class="absolute bottom-4 left-4 z-10 inline-flex items-center gap-2 rounded-full bg-navy/90 px-4 py-2 text-xs font-bold text-white shadow-lift backdrop-blur-md transition hover:bg-sage">
+            <span data-i18n="mapLabel">Open in Google Maps</span> ↗
+          </a>
         </div>
       </div>
     </section>
