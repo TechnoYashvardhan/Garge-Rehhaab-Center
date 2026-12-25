@@ -7,548 +7,1312 @@
   <title>Garge Rehhaab Center | Specialized Pediatric Therapy — Agra</title>
   <meta name="description"
     content="Garge Rehhaab Center offers specialized pediatric therapy for Autism, ADHD, Cerebral Palsy & more. Founded by Dr. Vishal Tripathi. Located in Agra. Est. 2005." />
+  <meta property="og:title" content="Garge Rehhaab Center | Specialized Pediatric Therapy — Agra" />
+  <meta property="og:description"
+    content="A warm sanctuary in Agra for Autism, ADHD, Cerebral Palsy, Speech Delay & holistic pediatric rehabilitation since 2005." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./src/assets/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0D1B2A" />
+
   <link rel="icon" type="image/jpeg" href="./src/assets/logo.jpg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="./src/style.css" />
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Garge Rehhaab Center",
+      "description": "Specialized pediatric therapy center for Autism Spectrum Disorder, ADHD, Cerebral Palsy, Down Syndrome, IDD, Speech Delay, and GDD in Agra.",
+      "foundingDate": "2005",
+      "telephone": "+91-70553-51375",
+      "medicalSpecialty": ["Pediatrics", "PhysicalTherapy", "OccupationalTherapy", "SpeechPathology"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Next to Narayana Techno School, Vishwakarma Green, Pashchimpuri",
+        "addressLocality": "Agra",
+        "addressRegion": "Uttar Pradesh",
+        "postalCode": "282007",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 27.201323,
+        "longitude": 77.948532
+      },
+      "openingHours": "Mo-Sa 12:00-18:00"
+    }
+  </script>
 </head>
 
-<body>
+<body class="bg-linen text-ink selection:bg-sage/20 selection:text-navy">
 
-  <!-- ═══════ NAVBAR ═══════ -->
-  <nav class="navbar" id="navbar">
-    <a href="#hero" class="logo-container">
-      <img src="./src/assets/logo.jpg" alt="Garge Rehhaab Center" class="logo" />
-    </a>
-    <div class="nav-links">
-      <a href="#hero" data-i18n="navHome">Home</a>
-      <a href="#mission" data-i18n="navMission">Mission</a>
-      <a href="#services" data-i18n="navServices">Services</a>
-      <a href="#conditions" data-i18n="navConditions">We Help</a>
-      <a href="#event" data-i18n="navEvent">Events</a>
-      <a href="#founder" data-i18n="navFounder">Founder</a>
-      <a href="#reviews" data-i18n="navReviews">Reviews</a>
-      <a href="#contact" class="nav-cta" data-i18n="navContact">Contact</a>
-    </div>
-    <div class="lang-switch">
-      <button id="lang-en" class="active">EN</button>
-      <button id="lang-hi">HI</button>
-    </div>
-    <button class="hamburger" id="hamburger" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-  <!-- Mobile Menu -->
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="#hero" data-i18n="navHome">Home</a>
-    <a href="#mission" data-i18n="navMission">Mission</a>
-    <a href="#services" data-i18n="navServices">Services</a>
-    <a href="#conditions" data-i18n="navConditions">We Help</a>
-    <a href="#event" data-i18n="navEvent">Events</a>
-    <a href="#founder" data-i18n="navFounder">Founder</a>
-    <a href="#reviews" data-i18n="navReviews">Reviews</a>
-    <a href="#contact" data-i18n="navContact">Contact</a>
+  <!-- Tactile Paper Grain -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress Guiding Thread -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Soft Halo Custom Cursor (Desktop fine pointer only) -->
+  <div class="halo-cursor" id="haloCursor" aria-hidden="true"><span id="haloCursorLabel"></span></div>
+  <div class="halo-cursor-dot" id="haloCursorDot" aria-hidden="true"></div>
+
+  <!-- ═══════ CINEMATIC PRELOADER (blooming sanctuary arc) ═══════ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <svg width="88" height="88" viewBox="0 0 88 88" fill="none" class="overflow-visible">
+      <circle id="preCircle" cx="44" cy="44" r="36" stroke="#4FA394" stroke-width="1.8" stroke-linecap="round" />
+      <path id="preArc" d="M26 52C34 58 54 58 62 46" stroke="#F6CB6E" stroke-width="2" stroke-linecap="round" />
+      <path id="preSprout" d="M44 48C44 35 44 26 44 20M44 34C38 30 34 25 34 20C40 20 44 26 44 34ZM44 29C50 25 55 21 56 17C50 17 45 22 44 29Z"
+        stroke="#FBF8F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+    <p class="font-display italic text-lg tracking-wide text-linen/85" data-i18n="preloaderText">Every small step matters</p>
   </div>
 
-  <!-- ═══════ HERO ═══════ -->
-  <header id="hero" class="hero">
-    <div class="hero-overlay"></div>
-    <video class="hero-bg" autoplay muted loop playsinline poster="./media/images/about-therapy-session.jpeg">
-      <source src="./media/videos/hero-background.mp4" type="video/mp4">
-    </video>
-    <div class="container hero-content">
-      <span class="hero-badge animate-up delay-1" data-i18n="heroTagline">Est. 2005 · Agra · Specialized Pediatric
-        Therapy</span>
-      <h2 data-i18n="heroSubtitle" class="hero-sub animate-up delay-1">Garge Rehhaab Center</h2>
-      <h1 data-i18n="heroTitle" class="animate-up delay-2">Empowering Every Child to Reach Their Full Potential.</h1>
-      <div class="hero-actions animate-up delay-3">
-        <a href="https://forms.gle/wFCbrRMV9Z961W7M7" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="ctaButton">Book a Consultation</a>
-        <a href="#services" class="btn-outline">Our Therapies ↓</a>
+  <!-- ═══════ FLOATING GLASS NAVBAR ═══════ -->
+  <header class="fixed top-0 inset-x-0 z-50 px-4 pt-4 sm:px-6 lg:px-8 pointer-events-none">
+    <nav id="navbar"
+      class="site-nav pointer-events-auto mx-auto flex max-w-7xl items-center justify-between gap-3 rounded-full border border-white/20 bg-navy/30 px-4 py-2.5 text-white backdrop-blur-md lg:px-6">
+      <a href="#hero" class="flex items-center gap-3 shrink-0 group" data-magnetic>
+        <img src="./src/assets/logo.jpg" alt="Garge Rehhaab Center"
+          class="h-10 w-10 rounded-full object-cover ring-2 ring-white/40 transition-transform duration-500 group-hover:scale-105" />
+        <span class="hidden sm:block font-display text-sm font-semibold tracking-tight leading-none">
+          Garge <span class="font-normal opacity-80">Rehhaab</span>
+        </span>
+      </a>
+
+      <div class="hidden lg:flex items-center gap-6 text-[13px] font-medium tracking-wide">
+        <a href="#mission" class="nav-link opacity-90 hover:opacity-100" data-i18n="navMission">Philosophy</a>
+        <a href="#services" class="nav-link opacity-90 hover:opacity-100" data-i18n="navServices">Therapies</a>
+        <a href="#conditions" class="nav-link opacity-90 hover:opacity-100" data-i18n="navConditions">We Help</a>
+        <a href="#event" class="nav-link opacity-90 hover:opacity-100" data-i18n="navEvent">Events</a>
+        <a href="#founder" class="nav-link opacity-90 hover:opacity-100" data-i18n="navFounder">Founder</a>
+        <a href="#reviews" class="nav-link opacity-90 hover:opacity-100" data-i18n="navReviews">Stories</a>
       </div>
-    </div>
-    <div class="hero-scroll-hint">
-      <div class="scroll-line"></div>
-      <span>Scroll</span>
-    </div>
+
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <!-- Segmented EN / HI Switch with spring thumb -->
+        <div class="lang-pill border border-current/20 bg-current/5 text-[11px] font-bold tracking-wider" role="group" aria-label="Language switcher">
+          <span class="lang-pill-thumb" id="langThumb" aria-hidden="true"></span>
+          <button id="lang-en" type="button" class="relative z-10 px-2.5 py-1 rounded-full transition-colors cursor-pointer text-white" aria-pressed="true">EN</button>
+          <button id="lang-hi" type="button" class="relative z-10 px-2.5 py-1 rounded-full transition-colors cursor-pointer opacity-75" aria-pressed="false">HI</button>
+        </div>
+
+        <a href="#contact" data-magnetic
+          class="hidden lg:inline-flex items-center gap-1.5 rounded-full bg-marigold px-4 py-2 text-[12px] font-bold text-navy shadow-sm transition hover:bg-marigold-lt"
+          data-i18n="navContact">Visit Us</a>
+
+        <button id="hamburger" type="button" class="hamburger flex lg:hidden flex-col gap-[5px] p-2 cursor-pointer"
+          aria-expanded="false" aria-controls="mobileMenu" data-i18n-aria="menuAria" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
   </header>
 
-  <!-- ═══════ STATS ═══════ -->
-  <section class="stats-section">
-    <div class="container stats-grid">
-      <div class="stat-card animate-on-scroll">
-        <div class="counter-wrap"><span class="counter" data-target="350">0</span><span class="plus">+</span></div>
-        <p data-i18n="stat1Label">Children Transformed</p>
-      </div>
-      <div class="stat-card animate-on-scroll" style="animation-delay:.1s">
-        <div class="counter-wrap"><span class="counter" data-target="18">0</span><span class="plus">+</span></div>
-        <p data-i18n="stat2Label">Years of Excellence</p>
-      </div>
-      <div class="stat-card animate-on-scroll" style="animation-delay:.2s">
-        <div class="counter-wrap"><span class="counter" data-target="4">0</span><span class="plus"></span></div>
-        <p data-i18n="stat3Label">Therapy Domains</p>
-      </div>
-      <div class="stat-card animate-on-scroll" style="animation-delay:.3s">
-        <div class="counter-wrap"><span class="counter" data-target="7">0</span><span class="plus"></span></div>
-        <p data-i18n="stat4Label">Specialized Therapies</p>
-      </div>
+  <!-- Mobile Fullscreen Navigation Overlay -->
+  <div id="mobileMenu" class="fixed inset-0 z-40 flex flex-col justify-between bg-navy-deep px-6 pt-28 pb-10 text-linen opacity-0 pointer-events-none transition-opacity duration-300 lg:hidden">
+    <nav class="flex flex-col gap-3">
+      <a href="#hero" class="mobile-nav-link font-display text-3xl font-medium hover:text-marigold-lt transition" data-i18n="navHome">Home</a>
+      <a href="#mission" class="mobile-nav-link font-display text-3xl font-medium hover:text-marigold-lt transition" data-i18n="navMission">Philosophy</a>
+      <a href="#services" class="mobile-nav-link font-display text-3xl font-medium hover:text-marigold-lt transition" data-i18n="navServices">Therapies</a>
+      <a href="#conditions" class="mobile-nav-link font-display text-3xl font-medium hover:text-marigold-lt transition" data-i18n="navConditions">We Help</a>
+      <a href="#event" class="mobile-nav-link font-display text-3xl font-medium hover:text-marigold-lt transition" data-i18n="navEvent">Events</a>
+      <a href="#founder" class="mobile-nav-link font-display text-3xl font-medium hover:text-marigold-lt transition" data-i18n="navFounder">Founder</a>
+      <a href="#reviews" class="mobile-nav-link font-display text-3xl font-medium hover:text-marigold-lt transition" data-i18n="navReviews">Stories</a>
+      <a href="#contact" class="mobile-nav-link font-display text-3xl font-medium text-marigold-lt transition" data-i18n="navContact">Visit Us</a>
+    </nav>
+    <div class="flex items-center justify-between border-t border-white/10 pt-5">
+      <a href="https://wa.me/917055351375" target="_blank" rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 rounded-full bg-[#25D366]/20 border border-[#25D366]/40 px-4 py-2 text-xs font-semibold text-[#7EF0A9]">
+        <span data-i18n="mobileWhatsApp">WhatsApp</span> →
+      </a>
+      <a href="tel:+917055351375" class="text-sm font-semibold text-sage-lt">+91 70553 51375</a>
     </div>
-  </section>
-
-  <!-- ═══════ MISSION / TRIBUTE ═══════ -->
-  <section id="mission" class="section tribute-section">
-    <div class="container tribute-grid animate-on-scroll">
-      <div class="tribute-img-col">
-        <div class="tribute-img-wrapper">
-          <img src="./src/assets/acharya.png" alt="Pt. Shri Ram Sharma Acharya" class="tribute-img" />
-        </div>
-        <div class="tribute-name-card">
-          <p class="tname">पं. श्री राम शर्मा आचार्य</p>
-          <p class="tsub">Pt. Shri Ram Sharma Acharya</p>
-          <p class="torg">Founder, All World Gayatri Pariwar</p>
-        </div>
-      </div>
-      <div class="tribute-text-col">
-        <span class="section-badge" data-i18n="tributeTitle">Our Guiding Light & Philosophy</span>
-        <blockquote class="mission-quote" data-i18n="tributeQuote"></blockquote>
-        <p data-i18n="tributeText" class="section-text"></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════ ABOUT (BENTO) ═══════ -->
-  <section id="about" class="section bg-soft">
-    <div class="container">
-      <div class="bento-grid animate-on-scroll">
-        <div class="bento-text">
-          <span class="section-badge">Est. 2005</span>
-          <h2 data-i18n="aboutTitle" class="section-title">About Garge Rehhaab Center</h2>
-          <p data-i18n="aboutText" class="section-text"></p>
-        </div>
-        <div class="bento-img">
-          <img src="./media/images/about-therapy-session.jpeg" alt="Therapy session at Garge Rehhaab Center"
-            onerror="this.src='https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=800&q=80'" />
-        </div>
-        <div class="bento-dark">
-          <p data-i18n="impactText" class="impact-text"></p>
-          <div class="impact-number">350<span>+</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════ SERVICES ═══════ -->
-  <section id="services" class="section bg-dark">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <h2 data-i18n="servicesTitle" class="section-title light">Our Therapies & Services</h2>
-        <p data-i18n="servicesSubtitle" class="section-sub light"></p>
-      </div>
-      <div class="services-grid animate-on-scroll">
-        <div class="svc-card">
-          <div class="svc-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
-              <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
-              <path d="M12 5v13" />
-              <path d="M8.5 9A2.5 2.5 0 0 0 11 11.5" />
-              <path d="M15.5 9A2.5 2.5 0 0 1 13 11.5" />
-              <path d="M8.5 15A2.5 2.5 0 0 1 11 12.5" />
-              <path d="M15.5 15A2.5 2.5 0 0 0 13 12.5" />
-            </svg>
-          </div>
-          <h3 data-i18n="svc1Title">Pediatric Physiotherapy</h3>
-          <p data-i18n="svc1Desc"></p>
-        </div>
-        <div class="svc-card">
-          <div class="svc-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 11V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0" />
-              <path d="M14 10V4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v2" />
-              <path d="M10 10.5V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v8" />
-              <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />
-            </svg>
-          </div>
-          <h3 data-i18n="svc2Title">Occupational Therapy</h3>
-          <p data-i18n="svc2Desc"></p>
-        </div>
-        <div class="svc-card">
-          <div class="svc-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="3" />
-              <ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(45 12 12)" />
-              <ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(-45 12 12)" />
-            </svg>
-          </div>
-          <h3 data-i18n="svc3Title">Sensory Integration Therapy</h3>
-          <p data-i18n="svc3Desc"></p>
-        </div>
-        <div class="svc-card">
-          <div class="svc-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
-              <path d="M8 10v0" />
-              <path d="M10 8.5v3" />
-              <path d="M12 7v6" />
-              <path d="M14 8.5v3" />
-              <path d="M16 10v0" />
-            </svg>
-          </div>
-          <h3 data-i18n="svc4Title">Speech & Language Therapy</h3>
-          <p data-i18n="svc4Desc"></p>
-        </div>
-        <div class="svc-card">
-          <div class="svc-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
-              <path d="M5 3v4" />
-              <path d="M19 17v4" />
-              <path d="M3 5h4" />
-              <path d="M17 19h4" />
-            </svg>
-          </div>
-          <h3 data-i18n="svc5Title">Reiki Therapy</h3>
-          <p data-i18n="svc5Desc"></p>
-        </div>
-        <div class="svc-card">
-          <div class="svc-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
-              <path d="M22 10v6" />
-              <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
-            </svg>
-          </div>
-          <h3 data-i18n="svc6Title">Special Education</h3>
-          <p data-i18n="svc6Desc"></p>
-        </div>
-        <div class="svc-card wide">
-          <div class="svc-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-              <path d="M20 3v4" />
-              <path d="M22 5h-4" />
-            </svg>
-          </div>
-          <h3 data-i18n="svc7Title">Dark Room Therapy</h3>
-          <p data-i18n="svc7Desc"></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════ CONDITIONS ═══════ -->
-  <section id="conditions" class="section bg-surface">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <h2 data-i18n="conditionsTitle" class="section-title">Conditions We Specialize In</h2>
-        <p data-i18n="conditionsSubtitle" class="section-sub"></p>
-      </div>
-      <div class="conditions-grid animate-on-scroll">
-        <div class="cond-pill">
-          <span class="cond-dot"></span>
-          <span data-i18n="cond1">Autism Spectrum Disorder (ASD)</span>
-        </div>
-        <div class="cond-pill">
-          <span class="cond-dot"></span>
-          <span data-i18n="cond2">ADHD</span>
-        </div>
-        <div class="cond-pill">
-          <span class="cond-dot"></span>
-          <span data-i18n="cond3">Cerebral Palsy</span>
-        </div>
-        <div class="cond-pill">
-          <span class="cond-dot"></span>
-          <span data-i18n="cond4">Down Syndrome</span>
-        </div>
-        <div class="cond-pill double">
-          <span class="cond-dot"></span>
-          <div>
-            <strong data-i18n="cond5">IDD</strong>
-            <small data-i18n="cond5Sub">Intellectual & Developmental Disabilities</small>
-          </div>
-        </div>
-        <div class="cond-pill">
-          <span class="cond-dot"></span>
-          <span data-i18n="cond6">Speech Delayed Children</span>
-        </div>
-        <div class="cond-pill double">
-          <span class="cond-dot"></span>
-          <div>
-            <strong data-i18n="cond7">GDD</strong>
-            <small data-i18n="cond7Sub">Global Developmental Delay</small>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════ EVENT ═══════ -->
-  <section id="event" class="section event-section">
-    <div class="container">
-      <div class="event-card animate-on-scroll">
-        <div class="event-text">
-          <span class="event-badge" data-i18n="eventBadge">World Autism Awareness Day</span>
-          <h2 data-i18n="eventTitle" class="section-title light">Recent Event</h2>
-          <p data-i18n="eventDesc" class="section-text light"></p>
-        </div>
-        <div class="event-imgs">
-          <img src="./media/images/event1.jpeg" alt="Event photo" onerror="this.style.display='none'" />
-          <img src="./media/images/event2.JPG" alt="Event photo" onerror="this.style.display='none'" />
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════ FOUNDER ═══════ -->
-  <section id="founder" class="section bg-soft founder-section">
-    <div class="container founder-grid animate-on-scroll">
-      <div class="founder-img-col">
-        <div class="profile-img-wrapper">
-          <img src="./media/images/founder-dr-vishal.jpeg" alt="Dr. Vishal Tripathi" class="profile-img"
-            onerror="this.src='https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80'" />
-        </div>
-      </div>
-      <div class="founder-text-col">
-        <span class="section-badge" data-i18n="founderTitle">Meet the Founder</span>
-        <h2 class="section-title founder-name-title">Dr. Vishal Tripathi</h2>
-        <p class="founder-creds" data-i18n="founderCredentials">BPT · MPT (Pediatrics, 1st Division) · Certified Autism
-          Therapist</p>
-        <p data-i18n="founderText" class="section-text"></p>
-
-        <div class="certs-section">
-          <h4 data-i18n="founderCertTitle">Degrees & Certifications</h4>
-          <div class="certs-grid">
-            <div class="cert-thumb" onclick="openLightbox(this)">
-              <img src="./media/certificates/cert-nims-mpt-pediatrics.jpeg" alt="MPT Pediatrics – NIMS University" />
-              <span>MPT Pediatrics – NIMS University</span>
-            </div>
-            <div class="cert-thumb" onclick="openLightbox(this)">
-              <img src="./media/certificates/cert-allahabad-bpt.jpeg" alt="BPT – Allahabad Agricultural Institute" />
-              <span>BPT – Allahabad Agricultural Institute</span>
-            </div>
-            <div class="cert-thumb" onclick="openLightbox(this)">
-              <img src="./media/certificates/cert-cerebral-palsy-workshop.jpeg"
-                alt="Neurodevelopmental Therapy – CPCON 2010" />
-              <span>NDT Workshop – CPCON 2010</span>
-            </div>
-            <div class="cert-thumb" onclick="openLightbox(this)">
-              <img src="./media/certificates/cert-aiap-cerebral-palsy.jpeg" alt="Cerebral Palsy Rehab – AIAP" />
-              <span>CP Rehab Workshop – AIAP</span>
-            </div>
-            <div class="cert-thumb" onclick="openLightbox(this)">
-              <img src="./media/certificates/cert-indian-red-cross.jpeg" alt="Indian Red Cross Society – Life Member" />
-              <span>Indian Red Cross – Life Member</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Certificate Lightbox -->
-  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close lightbox">✕</button>
-    <img id="lightbox-img" src="" alt="Certificate" onclick="event.stopPropagation()" />
   </div>
 
-  <!-- ═══════ REVIEWS ═══════ -->
-  <section id="reviews" class="section bg-dark">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <h2 data-i18n="reviewsTitle" class="section-title light">What Families Say</h2>
-        <p data-i18n="reviewsSubtitle" class="section-sub light"></p>
+  <main>
+
+    <!-- ═══════ HERO: CINEMATIC SANCTUARY OPENING ═══════ -->
+    <section id="hero" data-nav-theme="dark"
+      class="relative min-h-[100svh] w-full flex flex-col justify-end lg:justify-center overflow-hidden bg-navy-deep text-white pt-28 pb-28 lg:py-28">
+      <!-- Video Background with Parallax Wrapper -->
+      <div class="absolute inset-0 -z-20 overflow-hidden">
+        <video id="heroVideo" class="h-full w-full object-cover scale-105 opacity-70" autoplay muted loop playsinline preload="metadata">
+          <source src="./media/videos/hero-background.mp4" type="video/mp4" />
+        </video>
       </div>
-      <div class="reviews-grid animate-on-scroll">
-        <div class="review-card featured">
-          <div class="review-stars" data-i18n="reviewsStars">★★★★★</div>
-          <blockquote data-i18n="review1Text"></blockquote>
-          <footer data-i18n="review1Name">Varun Harsh (Father)</footer>
-        </div>
-        <div class="review-card">
-          <div class="review-stars" data-i18n="reviewsStars">★★★★★</div>
-          <blockquote data-i18n="review2Text"></blockquote>
-          <footer data-i18n="review2Name">Deepa Vaibhav (Mother)</footer>
-        </div>
-        <div class="review-card">
-          <div class="review-stars" data-i18n="reviewsStars">★★★★★</div>
-          <blockquote data-i18n="review3Text"></blockquote>
-          <footer data-i18n="review3Name">Sandhya C Sen</footer>
-        </div>
-        <div class="review-card">
-          <div class="review-stars" data-i18n="reviewsStars">★★★★★</div>
-          <blockquote data-i18n="review4Text"></blockquote>
-          <footer data-i18n="review4Name">Verified Parent (JustDial)</footer>
+      <!-- Warm Twilight Sanctuary Gradient -->
+      <div class="hero-overlay-grad absolute inset-0 -z-10" aria-hidden="true"></div>
+
+      <!-- Interactive Sensory Orbs drifting with cursor -->
+      <div class="hero-orb -top-24 right-[8%] h-80 w-80 bg-marigold/20" data-parallax-orb="0.04" aria-hidden="true"></div>
+      <div class="hero-orb bottom-[12%] -left-16 h-96 w-96 bg-sage-lt/25" data-parallax-orb="-0.03" aria-hidden="true"></div>
+      <div class="hero-orb top-[38%] left-[44%] h-64 w-64 bg-lavender/15" data-parallax-orb="0.025" aria-hidden="true"></div>
+
+      <!-- Subtle Living Botanical Thread SVG in Hero -->
+      <svg class="pointer-events-none absolute right-0 bottom-0 h-[78%] w-auto opacity-25 hidden md:block" viewBox="0 0 420 560" fill="none" aria-hidden="true">
+        <path id="heroGuidingPath" d="M420 520 C 310 470, 260 360, 290 250 C 320 140, 210 90, 90 120 C 40 132, 20 80, 10 30"
+          stroke="url(#heroPathGrad)" stroke-width="2" stroke-linecap="round" />
+        <circle cx="290" cy="250" r="5" fill="#F6CB6E" class="hero-node" />
+        <circle cx="90" cy="120" r="4" fill="#4FA394" class="hero-node" />
+        <defs>
+          <linearGradient id="heroPathGrad" x1="420" y1="520" x2="10" y2="30" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#4FA394" />
+            <stop offset="0.55" stop-color="#F6CB6E" />
+            <stop offset="1" stop-color="#FBF8F3" stop-opacity="0.2" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div class="relative z-10 mx-auto w-full max-w-7xl px-6 lg:px-10">
+        <div class="max-w-4xl">
+          <div class="hero-stagger mb-5 inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/10 px-4 py-1.5 backdrop-blur-md">
+            <span class="h-2 w-2 rounded-full bg-marigold-lt shadow-[0_0_12px_#F6CB6E]"></span>
+            <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-marigold-lt" data-i18n="heroTagline">Est. 2005 · Agra · Specialized Pediatric Therapy</span>
+          </div>
+
+          <p class="hero-stagger mb-3 font-sans text-xs sm:text-sm font-semibold uppercase tracking-[0.34em] text-sage-lt" data-i18n="heroSubtitle">
+            Garge Rehhaab Center
+          </p>
+
+          <h1 id="heroTitle" data-i18n="heroTitle"
+            class="font-display text-[clamp(2.45rem,6.4vw,5.4rem)] font-medium leading-[1.06] tracking-[-0.025em] text-white">
+            Empowering Every Child to Reach Their Full Potential.
+          </h1>
+
+          <p class="hero-stagger mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-white/75 font-light" data-i18n="heroLead">
+            A warm sanctuary where pediatric physiotherapy, sensory care, speech therapy, and compassion come together to nurture every child's unique journey.
+          </p>
+
+          <div class="hero-stagger mt-9 flex flex-wrap items-center gap-4">
+            <a href="https://forms.gle/wFCbrRMV9Z961W7M7" target="_blank" rel="noopener noreferrer" data-magnetic
+              class="group inline-flex w-full sm:w-auto items-center justify-center gap-3 rounded-full bg-marigold px-8 py-4 text-sm font-bold text-navy shadow-[0_16px_40px_-8px_rgba(229,169,59,0.45)] transition hover:bg-marigold-lt">
+              <span data-i18n="ctaButton">Book a Consultation</span>
+              <svg class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+
+            <a href="#services" data-magnetic
+              class="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-full border border-white/30 bg-white/5 px-7 py-4 text-sm font-semibold text-white backdrop-blur-sm transition hover:border-white/70 hover:bg-white/15">
+              <span data-i18n="heroSecondaryCta">Explore Therapies</span>
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M12 5v14" /><path d="m19 12-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
         </div>
       </div>
 
-      <!-- Review screenshots -->
-      <div class="review-screenshots animate-on-scroll">
-        <div class="rs-scroll">
-          <img src="./media/reviews/review-google-1.jpeg" alt="Google review" />
-          <img src="./media/reviews/review-google-2.jpeg" alt="Google review" />
-          <img src="./media/reviews/review-justdial-1.jpeg" alt="JustDial review" />
-          <img src="./media/reviews/review-justdial-2.jpeg" alt="JustDial review" />
-          <img src="./media/reviews/review-whatsapp-3.jpeg" alt="Parent message" />
+      <!-- Scroll Cue -->
+      <div class="hidden md:flex flex-col items-center gap-2.5 absolute bottom-12 left-1/2 -translate-x-1/2 text-[10px] font-semibold uppercase tracking-[0.26em] text-white/55">
+        <div class="scroll-cue-bar"></div>
+        <span data-i18n="heroScroll">Scroll to begin</span>
+      </div>
+
+      <!-- Organic Wave Transition to Warm Linen -->
+      <svg class="pointer-events-none absolute -bottom-px inset-x-0 w-full h-10 sm:h-16 text-linen" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0,48 C240,86 480,10 720,42 C960,74 1200,12 1440,44 L1440,80 L0,80 Z" />
+      </svg>
+    </section>
+
+    <!-- ═══════ IMPACT STATS STRIP ═══════ -->
+    <section id="impact" data-nav-theme="light" class="relative z-10 bg-linen pt-8 pb-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-6 lg:px-10">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <div class="stat-tile reveal-up rounded-3xl border border-clay/80 bg-white/85 p-6 sm:p-8 shadow-soft backdrop-blur-sm transition hover:-translate-y-1.5 hover:shadow-lift">
+            <div class="flex items-baseline gap-1 font-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-navy">
+              <span class="counter" data-target="350">0</span><span class="text-sage">+</span>
+            </div>
+            <p class="mt-2 text-xs sm:text-sm font-semibold text-muted" data-i18n="stat1Label">Children Transformed</p>
+          </div>
+
+          <div class="stat-tile reveal-up rounded-3xl border border-clay/80 bg-white/85 p-6 sm:p-8 shadow-soft backdrop-blur-sm transition hover:-translate-y-1.5 hover:shadow-lift">
+            <div class="flex items-baseline gap-1 font-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-navy">
+              <span class="counter" data-target="20">0</span><span class="text-marigold">+</span>
+            </div>
+            <p class="mt-2 text-xs sm:text-sm font-semibold text-muted" data-i18n="stat2Label">Years of Excellence</p>
+          </div>
+
+          <div class="stat-tile reveal-up rounded-3xl border border-clay/80 bg-white/85 p-6 sm:p-8 shadow-soft backdrop-blur-sm transition hover:-translate-y-1.5 hover:shadow-lift">
+            <div class="flex items-baseline gap-1 font-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-navy">
+              <span class="counter" data-target="4">0</span>
+            </div>
+            <p class="mt-2 text-xs sm:text-sm font-semibold text-muted" data-i18n="stat3Label">Therapy Domains</p>
+          </div>
+
+          <div class="stat-tile reveal-up rounded-3xl border border-clay/80 bg-white/85 p-6 sm:p-8 shadow-soft backdrop-blur-sm transition hover:-translate-y-1.5 hover:shadow-lift">
+            <div class="flex items-baseline gap-1 font-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-navy">
+              <span class="counter" data-target="7">0</span>
+            </div>
+            <p class="mt-2 text-xs sm:text-sm font-semibold text-muted" data-i18n="stat4Label">Specialized Therapies</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ KINETIC EMPATHY MARQUEE RIBBON ═══════ -->
+    <div class="overflow-hidden border-y border-clay bg-sand py-5 select-none" aria-hidden="true">
+      <div class="marquee-track flex items-center gap-10" id="marqueeTrack">
+        <div class="marquee-group flex items-center gap-10 pr-10">
+          <span class="font-display italic text-2xl sm:text-3xl text-navy/85" data-i18n="marquee1">Patience</span>
+          <span class="h-2 w-2 rounded-full bg-sage"></span>
+          <span class="font-display text-2xl sm:text-3xl text-sage" data-i18n="marquee2">Sensory Care</span>
+          <span class="h-2 w-2 rounded-full bg-marigold"></span>
+          <span class="font-display italic text-2xl sm:text-3xl text-navy/85" data-i18n="marquee3">Small Steps</span>
+          <span class="h-2 w-2 rounded-full bg-coral"></span>
+          <span class="font-display text-2xl sm:text-3xl text-navy/70" data-i18n="marquee4">Play & Discovery</span>
+          <span class="h-2 w-2 rounded-full bg-lavender"></span>
+          <span class="font-display italic text-2xl sm:text-3xl text-navy/85" data-i18n="marquee5">Inclusion</span>
+          <span class="h-2 w-2 rounded-full bg-marigold"></span>
+          <span class="font-display text-2xl sm:text-3xl text-coral" data-i18n="marquee6">Compassion</span>
+          <span class="h-2 w-2 rounded-full bg-sage"></span>
+          <span class="font-display italic text-2xl sm:text-3xl text-navy/85" data-i18n="marquee7">Every Milestone</span>
+          <span class="h-2 w-2 rounded-full bg-sky"></span>
+          <span class="font-display text-2xl sm:text-3xl text-navy/85" data-i18n="marquee8">Hope</span>
+          <span class="h-2 w-2 rounded-full bg-marigold"></span>
         </div>
       </div>
     </div>
-  </section>
 
-  <!-- ═══════ CONTACT ═══════ -->
-  <section id="contact" class="section contact-section bg-surface">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <h2 data-i18n="contactTitle" class="section-title">Visit Us</h2>
-        <p data-i18n="contactSubtitle" class="section-sub"></p>
-      </div>
-      <div class="contact-grid animate-on-scroll">
-        <a href="tel:+917055351375" class="contact-card">
-          <div class="contact-icon">
-            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
-              </path>
-            </svg>
+    <!-- ═══════ PHILOSOPHY / TRIBUTE ═══════ -->
+    <section id="mission" data-nav-theme="light" class="relative overflow-hidden bg-linen py-24 lg:py-32">
+      <!-- Delicate ambient glow -->
+      <div class="pointer-events-none absolute -top-28 right-[-8%] h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(229,169,59,0.14),transparent_68%)]" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-24 left-[-10%] h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle,rgba(45,122,109,0.09),transparent_70%)]" aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-7xl px-6 lg:px-10">
+        <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+          <!-- Arched Portrait -->
+          <div class="lg:col-span-5 reveal-up">
+            <div class="relative mx-auto max-w-sm lg:max-w-none">
+              <div class="arch-frame overflow-hidden border-[6px] border-white bg-[#F3ECE0] shadow-lift">
+                <img src="./src/assets/acharya.png" alt="Pt. Shri Ram Sharma Acharya" loading="lazy" decoding="async"
+                  class="aspect-[4/4.3] w-full object-cover object-top parallax-img" />
+              </div>
+              <div class="relative -mt-8 mx-4 sm:mx-6 rounded-2xl bg-navy p-5 sm:p-6 text-white shadow-lift">
+                <p class="font-display text-lg sm:text-xl font-medium text-marigold-lt">पं. श्री राम शर्मा आचार्य</p>
+                <p class="mt-0.5 text-sm font-medium text-white/90">Pt. Shri Ram Sharma Acharya</p>
+                <p class="mt-1 text-xs tracking-wide text-white/60" data-i18n="tributeOrg">Founder, All World Gayatri Pariwar</p>
+              </div>
+            </div>
           </div>
-          <h4 data-i18n="phoneLabel">Call / WhatsApp</h4>
-          <p>+91 70553 51375</p>
-        </a>
-        <a href="https://maps.google.com/?q=27.201323,77.948532" target="_blank" rel="noopener noreferrer" class="contact-card">
-          <div class="contact-icon">
-            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+
+          <!-- Editorial Quote with Scrub Illumination -->
+          <div class="lg:col-span-7">
+            <div class="reveal-up flex items-center gap-3 mb-6">
+              <span class="h-px w-10 bg-sage"></span>
+              <span class="text-xs font-bold uppercase tracking-[0.22em] text-sage" data-i18n="tributeTitle">Our Guiding Light & Philosophy</span>
+            </div>
+
+            <blockquote id="scrubQuote" data-i18n="tributeQuote"
+              class="font-display italic text-[clamp(1.65rem,3.4vw,2.75rem)] leading-[1.32] text-navy border-l-4 border-marigold pl-6 sm:pl-8">
+              “Empathy, compassion, and the spirit of selfless service — these are the pillars of true healing.”
+            </blockquote>
+
+            <p data-i18n="tributeText" class="reveal-up mt-8 max-w-2xl text-base sm:text-lg leading-[1.85] text-muted">
+              Pt. Shri Ram Sharma Acharya, the visionary founder of All World Gayatri Pariwar, dedicated his life to the service of humanity. He taught that true progress comes from nurturing every soul with love and wisdom. At Garge Rehhaab Center, we draw our deepest inspiration from his philosophy — that every child, regardless of their challenges, holds infinite potential. His vision of a compassionate world guides our hands every single day as we work with each child with love, patience, and unwavering dedication.
+            </p>
+
+            <!-- Scroll-drawn botanical flourish -->
+            <svg class="mt-10 h-10 w-44 text-sage/60" viewBox="0 0 180 40" fill="none" aria-hidden="true">
+              <path id="missionVine" d="M2 24 C 38 6, 76 38, 118 18 C 142 7, 160 18, 178 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              <circle cx="118" cy="18" r="3" fill="#E5A93B" />
             </svg>
-          </div>
-          <h4 data-i18n="addressLabel">Our Address</h4>
-          <p data-i18n="addressText">Next to Narayana Techno School, Vishwakarma Green, Pashchimpuri, Agra – 282007</p>
-          <span class="map-link" data-i18n="mapLabel">Open in Google Maps →</span>
-        </a>
-        <div class="contact-card">
-          <div class="contact-icon">
-            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-            </svg>
-          </div>
-          <h4 data-i18n="hoursLabel">Clinic Hours</h4>
-          <p data-i18n="hoursText">Monday – Saturday: 12:00 PM – 6:00 PM</p>
-          <p class="closed" data-i18n="hoursSun">Sunday: Closed</p>
-        </div>
-        <div class="contact-card social-card">
-          <h4 data-i18n="socialLabel">Follow Us</h4>
-          <div class="social-links">
-            <a href="https://www.facebook.com/profile.php?id=61575889040955" target="_blank" rel="noopener noreferrer" class="social-btn fb">
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
-              </svg>
-              Facebook
-            </a>
-            <a href="https://www.instagram.com/gargerehhaabcenter?igsh=aWZraXJzM2dhYm5o" target="_blank" rel="noopener noreferrer"
-              class="social-btn ig">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
-                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-              </svg>
-              Instagram
-            </a>
-            <a href="https://youtube.com/@gargerehhaabcenter?si=SjuJmBW84a6C2xUA" target="_blank" rel="noopener noreferrer" class="social-btn yt">
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path
-                  d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 001.95-1.97A29 29 0 0023 12a29 29 0 00-.46-5.58z">
-                </path>
-                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"></polygon>
-              </svg>
-              YouTube
-            </a>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Google Maps embed -->
-      <div class="map-embed animate-on-scroll">
-        <iframe src="https://maps.google.com/maps?q=27.201323,77.948532&z=16&output=embed" width="100%" height="380"
-          style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          title="Garge Rehhaab Center Location">
-        </iframe>
+    <!-- ═══════ ABOUT SANCTUARY BENTO ═══════ -->
+    <section id="about" data-nav-theme="light" class="bg-sand/70 py-20 lg:py-28">
+      <div class="mx-auto max-w-7xl px-6 lg:px-10">
+        <div class="grid gap-6 lg:grid-cols-12">
+          <!-- Story Card -->
+          <div class="reveal-up lg:col-span-7 flex flex-col justify-between rounded-[2rem] border border-clay bg-white p-8 sm:p-12 shadow-soft">
+            <div>
+              <span class="inline-block rounded-full bg-sage/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.2em] text-sage" data-i18n="aboutEyebrow">Est. 2005 · Agra</span>
+              <h2 class="mt-5 font-display text-[clamp(2rem,4vw,3.1rem)] font-medium leading-[1.12] text-navy" data-i18n="aboutTitle">
+                About Garge Rehhaab Center
+              </h2>
+              <p class="mt-5 text-base sm:text-lg leading-[1.85] text-muted" data-i18n="aboutText">
+                Established in 2005, Garge Rehhaab Center has evolved into a trusted sanctuary for the holistic development of special children. Founded by Dr. Vishal Tripathi, our mission is simple: to provide every child with the right direction, world-class therapy, and unwavering guidance, helping them integrate into mainstream society.
+              </p>
+            </div>
+
+            <div class="mt-8 flex flex-wrap gap-2.5 pt-6 border-t border-clay/60">
+              <span class="inline-flex items-center gap-2 rounded-full bg-linen px-4 py-2 text-xs font-semibold text-navy">
+                <span class="h-1.5 w-1.5 rounded-full bg-sage"></span>
+                <span data-i18n="aboutPill1">Individualized Care Plans</span>
+              </span>
+              <span class="inline-flex items-center gap-2 rounded-full bg-linen px-4 py-2 text-xs font-semibold text-navy">
+                <span class="h-1.5 w-1.5 rounded-full bg-marigold"></span>
+                <span data-i18n="aboutPill2">Family-First Guidance</span>
+              </span>
+              <span class="inline-flex items-center gap-2 rounded-full bg-linen px-4 py-2 text-xs font-semibold text-navy">
+                <span class="h-1.5 w-1.5 rounded-full bg-coral"></span>
+                <span data-i18n="aboutPill3">Safe Sensory Spaces</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Vertical 4:5 Flyer Properly Framed (No Cropping!) -->
+          <div class="reveal-up lg:col-span-5 lg:row-span-2 group rounded-[2rem] border border-clay bg-white p-4 shadow-soft flex items-center justify-center cursor-pointer lightbox-trigger"
+            data-lightbox-src="./media/images/about-therapy-session.jpeg"
+            data-lightbox-caption-key="aboutTitle"
+            data-cursor="VIEW" role="button" tabindex="0">
+            <div class="overflow-hidden rounded-[1.4rem] bg-linen w-full">
+              <img src="./media/images/about-therapy-session.jpeg"
+                alt="Garge Rehhaab Center child therapy services overview"
+                loading="lazy" decoding="async"
+                class="w-full aspect-[4/5] object-contain transition-transform duration-700 group-hover:scale-[1.02]" />
+            </div>
+          </div>
+
+          <!-- Impact Highlight Card -->
+          <div class="reveal-up lg:col-span-7 relative overflow-hidden rounded-[2rem] bg-navy p-8 sm:p-10 text-white shadow-lift">
+            <div class="pointer-events-none absolute -right-14 -bottom-14 h-56 w-56 rounded-full bg-marigold/20 blur-2xl" aria-hidden="true"></div>
+            <div class="relative flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+              <div class="max-w-md">
+                <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-sage-lt mb-3" data-i18n="impactTag">Lives touched with warmth & science</p>
+                <p class="text-base sm:text-lg leading-relaxed text-white/85 font-light" data-i18n="impactText">
+                  Through two decades of dedicated service, we have transformed 350+ children's lives and reunited them with the joy of a normal, fulfilling life.
+                </p>
+              </div>
+              <div class="font-display text-6xl sm:text-7xl font-semibold leading-none text-marigold-lt shrink-0">
+                350<span class="text-sage-lt text-4xl sm:text-5xl">+</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- ═══════ CHAPTER 01: 7 THERAPIES HORIZONTAL STORYBOOK ═══════ -->
+    <section id="services" data-nav-theme="dark" class="relative bg-navy text-white overflow-hidden">
+      <!-- Organic wave entry -->
+      <svg class="pointer-events-none absolute -top-px inset-x-0 w-full h-10 sm:h-14 text-sand/70" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0,0 L1440,0 L1440,36 C1160,72 820,4 500,38 C280,62 120,24 0,42 Z" />
+      </svg>
+
+      <!-- Pinned Wrapper (desktop pinned via GSAP ScrollTrigger) -->
+      <div id="servicesPinWrap" class="pt-24 pb-20 lg:pt-28 lg:pb-16 lg:min-h-[100svh] flex flex-col justify-center">
+        <div class="mx-auto w-full max-w-7xl px-6 lg:px-10">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 lg:mb-12">
+            <div class="max-w-2xl">
+              <span class="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.24em] text-marigold-lt">
+                <span class="h-px w-8 bg-marigold-lt"></span>
+                <span data-i18n="servicesEyebrow">Chapter 01 — Our Craft</span>
+              </span>
+              <h2 class="mt-3 font-display text-[clamp(2rem,4.5vw,3.6rem)] font-medium leading-[1.08] text-white" data-i18n="servicesTitle">
+                Our Therapies & Services
+              </h2>
+              <p class="mt-3 text-sm sm:text-base text-white/65 font-light max-w-xl" data-i18n="servicesSubtitle">
+                A comprehensive suite of specialized therapies designed for the holistic development of every child.
+              </p>
+            </div>
+
+            <div class="flex items-center gap-5 shrink-0">
+              <p class="text-xs font-medium text-white/55" data-i18n="servicesScrollHint">Scroll or swipe to explore all 7 therapies</p>
+              <div class="hidden lg:flex items-center gap-3 rounded-full border border-white/15 bg-white/5 px-4 py-2 font-mono text-xs text-marigold-lt">
+                <span id="therapyStepNow">01</span>
+                <span class="text-white/30">/</span>
+                <span class="text-white/60">07</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Progress Track -->
+          <div class="hidden lg:block mb-8 h-px w-full bg-white/10 overflow-hidden rounded-full">
+            <div id="therapyProgress" class="h-full w-full origin-left scale-x-[0.14] bg-gradient-to-r from-sage-lt via-marigold to-coral"></div>
+          </div>
+        </div>
+
+        <!-- Horizontal Card Track -->
+        <div id="servicesScrollArea" class="w-full overflow-x-auto lg:overflow-visible no-scrollbar px-6 lg:px-10 pb-4 lg:pb-0 snap-x snap-mandatory lg:snap-none">
+          <div id="servicesTrack" class="flex gap-4 sm:gap-5 lg:gap-7 w-max pr-6 lg:pl-[max(0px,calc((100vw-80rem)/2))] lg:pr-20">
+
+            <!-- 01 Pediatric Physiotherapy -->
+            <article class="therapy-card snap-center w-[82vw] sm:w-[360px] lg:w-[400px] shrink-0 rounded-[2rem] border border-white/10 bg-navy-soft p-8 sm:p-9 flex flex-col justify-between min-h-[380px] sm:min-h-[420px]"
+              style="--card-glow: rgba(77, 150, 196, 0.28)" data-cursor="EXPLORE">
+              <div>
+                <div class="flex items-center justify-between mb-7">
+                  <span class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-sky/15 text-sky ring-1 ring-sky/25">
+                    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+                      <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+                      <path d="M12 5v13" />
+                    </svg>
+                  </span>
+                  <span class="font-display text-3xl text-white/15">01</span>
+                </div>
+                <span class="inline-block rounded-full bg-sky/15 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-sky" data-i18n="svcTag1">Movement</span>
+                <h3 class="mt-4 font-display text-2xl sm:text-[1.75rem] leading-tight text-white" data-i18n="svc1Title">Pediatric Physiotherapy</h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-white/65" data-i18n="svc1Desc">Targeted physical therapy to improve movement, strength, and motor coordination in children with physical disabilities.</p>
+              </div>
+              <a href="https://forms.gle/wFCbrRMV9Z961W7M7" target="_blank" rel="noopener noreferrer"
+                class="mt-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-marigold-lt hover:text-white transition">
+                <span data-i18n="svcBookLink">Book this therapy</span> →
+              </a>
+            </article>
+
+            <!-- 02 Occupational Therapy -->
+            <article class="therapy-card snap-center w-[82vw] sm:w-[360px] lg:w-[400px] shrink-0 rounded-[2rem] border border-white/10 bg-navy-soft p-8 sm:p-9 flex flex-col justify-between min-h-[380px] sm:min-h-[420px]"
+              style="--card-glow: rgba(90, 168, 125, 0.28)" data-cursor="EXPLORE">
+              <div>
+                <div class="flex items-center justify-between mb-7">
+                  <span class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-mint/15 text-mint ring-1 ring-mint/25">
+                    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" />
+                      <path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" />
+                      <path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" />
+                      <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />
+                    </svg>
+                  </span>
+                  <span class="font-display text-3xl text-white/15">02</span>
+                </div>
+                <span class="inline-block rounded-full bg-mint/15 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-mint" data-i18n="svcTag2">Independence</span>
+                <h3 class="mt-4 font-display text-2xl sm:text-[1.75rem] leading-tight text-white" data-i18n="svc2Title">Occupational Therapy</h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-white/65" data-i18n="svc2Desc">Helping children develop the fine motor skills and cognitive abilities needed for everyday activities and independence.</p>
+              </div>
+              <a href="https://forms.gle/wFCbrRMV9Z961W7M7" target="_blank" rel="noopener noreferrer"
+                class="mt-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-marigold-lt hover:text-white transition">
+                <span data-i18n="svcBookLink">Book this therapy</span> →
+              </a>
+            </article>
+
+            <!-- 03 Sensory Integration -->
+            <article class="therapy-card snap-center w-[82vw] sm:w-[360px] lg:w-[400px] shrink-0 rounded-[2rem] border border-white/10 bg-navy-soft p-8 sm:p-9 flex flex-col justify-between min-h-[380px] sm:min-h-[420px]"
+              style="--card-glow: rgba(229, 169, 59, 0.28)" data-cursor="EXPLORE">
+              <div>
+                <div class="flex items-center justify-between mb-7">
+                  <span class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-marigold/15 text-marigold-lt ring-1 ring-marigold/25">
+                    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                      <circle cx="12" cy="12" r="3" />
+                      <ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(45 12 12)" />
+                      <ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(-45 12 12)" />
+                    </svg>
+                  </span>
+                  <span class="font-display text-3xl text-white/15">03</span>
+                </div>
+                <span class="inline-block rounded-full bg-marigold/15 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-marigold-lt" data-i18n="svcTag3">Balance</span>
+                <h3 class="mt-4 font-display text-2xl sm:text-[1.75rem] leading-tight text-white" data-i18n="svc3Title">Sensory Integration Therapy</h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-white/65" data-i18n="svc3Desc">Addressing sensory processing challenges so children can better respond to their environment and engage with others.</p>
+              </div>
+              <a href="https://forms.gle/wFCbrRMV9Z961W7M7" target="_blank" rel="noopener noreferrer"
+                class="mt-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-marigold-lt hover:text-white transition">
+                <span data-i18n="svcBookLink">Book this therapy</span> →
+              </a>
+            </article>
+
+            <!-- 04 Speech & Language Therapy -->
+            <article class="therapy-card snap-center w-[82vw] sm:w-[360px] lg:w-[400px] shrink-0 rounded-[2rem] border border-white/10 bg-navy-soft p-8 sm:p-9 flex flex-col justify-between min-h-[380px] sm:min-h-[420px]"
+              style="--card-glow: rgba(217, 107, 82, 0.28)" data-cursor="EXPLORE">
+              <div>
+                <div class="flex items-center justify-between mb-7">
+                  <span class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-coral/15 text-coral ring-1 ring-coral/25">
+                    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                      <path d="M10 8.5v3" /><path d="M12 7v6" /><path d="M14 8.5v3" />
+                    </svg>
+                  </span>
+                  <span class="font-display text-3xl text-white/15">04</span>
+                </div>
+                <span class="inline-block rounded-full bg-coral/15 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-coral" data-i18n="svcTag4">Voice</span>
+                <h3 class="mt-4 font-display text-2xl sm:text-[1.75rem] leading-tight text-white" data-i18n="svc4Title">Speech & Language Therapy</h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-white/65" data-i18n="svc4Desc">Building communication skills, from basic speech production to complex language comprehension and social communication.</p>
+              </div>
+              <a href="https://forms.gle/wFCbrRMV9Z961W7M7" target="_blank" rel="noopener noreferrer"
+                class="mt-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-marigold-lt hover:text-white transition">
+                <span data-i18n="svcBookLink">Book this therapy</span> →
+              </a>
+            </article>
+
+            <!-- 05 Reiki Therapy -->
+            <article class="therapy-card snap-center w-[82vw] sm:w-[360px] lg:w-[400px] shrink-0 rounded-[2rem] border border-white/10 bg-navy-soft p-8 sm:p-9 flex flex-col justify-between min-h-[380px] sm:min-h-[420px]"
+              style="--card-glow: rgba(200, 108, 132, 0.28)" data-cursor="EXPLORE">
+              <div>
+                <div class="flex items-center justify-between mb-7">
+                  <span class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-rose/15 text-rose ring-1 ring-rose/25">
+                    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+                    </svg>
+                  </span>
+                  <span class="font-display text-3xl text-white/15">05</span>
+                </div>
+                <span class="inline-block rounded-full bg-rose/15 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-rose" data-i18n="svcTag5">Serenity</span>
+                <h3 class="mt-4 font-display text-2xl sm:text-[1.75rem] leading-tight text-white" data-i18n="svc5Title">Reiki Therapy</h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-white/65" data-i18n="svc5Desc">A gentle, holistic energy therapy that promotes deep relaxation, reduces anxiety, and supports the body's natural healing process.</p>
+              </div>
+              <a href="https://forms.gle/wFCbrRMV9Z961W7M7" target="_blank" rel="noopener noreferrer"
+                class="mt-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-marigold-lt hover:text-white transition">
+                <span data-i18n="svcBookLink">Book this therapy</span> →
+              </a>
+            </article>
+
+            <!-- 06 Special Education -->
+            <article class="therapy-card snap-center w-[82vw] sm:w-[360px] lg:w-[400px] shrink-0 rounded-[2rem] border border-white/10 bg-navy-soft p-8 sm:p-9 flex flex-col justify-between min-h-[380px] sm:min-h-[420px]"
+              style="--card-glow: rgba(79, 163, 148, 0.28)" data-cursor="EXPLORE">
+              <div>
+                <div class="flex items-center justify-between mb-7">
+                  <span class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-sage-lt/15 text-sage-lt ring-1 ring-sage-lt/25">
+                    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                      <path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                    </svg>
+                  </span>
+                  <span class="font-display text-3xl text-white/15">06</span>
+                </div>
+                <span class="inline-block rounded-full bg-sage-lt/15 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-sage-lt" data-i18n="svcTag6">Learning</span>
+                <h3 class="mt-4 font-display text-2xl sm:text-[1.75rem] leading-tight text-white" data-i18n="svc6Title">Special Education</h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-white/65" data-i18n="svc6Desc">Individualized academic and life-skills instruction tailored to each child's unique learning profile and developmental goals.</p>
+              </div>
+              <a href="https://forms.gle/wFCbrRMV9Z961W7M7" target="_blank" rel="noopener noreferrer"
+                class="mt-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-marigold-lt hover:text-white transition">
+                <span data-i18n="svcBookLink">Book this therapy</span> →
+              </a>
+            </article>
+
+            <!-- 07 Dark Room Therapy -->
+            <article class="therapy-card snap-center w-[82vw] sm:w-[360px] lg:w-[400px] shrink-0 rounded-[2rem] border border-lavender/35 bg-gradient-to-br from-[#191F38] to-navy-deep p-8 sm:p-9 flex flex-col justify-between min-h-[380px] sm:min-h-[420px]"
+              style="--card-glow: rgba(123, 116, 184, 0.35)" data-cursor="CALM">
+              <div>
+                <div class="flex items-center justify-between mb-7">
+                  <span class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-lavender/20 text-[#C2BDF5] ring-1 ring-lavender/35">
+                    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                      <path d="M20 3v4" /><path d="M22 5h-4" />
+                    </svg>
+                  </span>
+                  <span class="font-display text-3xl text-lavender/40">07</span>
+                </div>
+                <span class="inline-block rounded-full bg-lavender/20 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-[#C2BDF5]" data-i18n="svcTag7">Sanctuary</span>
+                <h3 class="mt-4 font-display text-2xl sm:text-[1.75rem] leading-tight text-white" data-i18n="svc7Title">Dark Room Therapy</h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-white/70" data-i18n="svc7Desc">A specialized sensory therapy using a controlled dark environment to reduce sensory overload and improve focus and calm.</p>
+              </div>
+              <a href="#darkroom"
+                class="mt-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-[#C2BDF5] hover:text-white transition">
+                <span data-i18n="darkRoomEyebrow">Interactive Experience</span> ↓
+              </a>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Mobile-Only Interactive Story Progress Controls -->
+        <div class="mt-6 flex lg:hidden items-center justify-between px-6">
+          <div class="flex items-center gap-2" id="mobileTherapyDots" aria-label="Therapy slide progress">
+            <span class="story-dot is-active" data-dot="0"></span>
+            <span class="story-dot" data-dot="1"></span>
+            <span class="story-dot" data-dot="2"></span>
+            <span class="story-dot" data-dot="3"></span>
+            <span class="story-dot" data-dot="4"></span>
+            <span class="story-dot" data-dot="5"></span>
+            <span class="story-dot" data-dot="6"></span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="mobileTherapyCount" class="font-mono text-[11px] font-semibold text-marigold-lt mr-1">01 / 07</span>
+            <button id="mobileTherapyPrev" type="button" aria-label="Previous therapy"
+              class="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 bg-white/10 text-sm text-white active:scale-90 transition">←</button>
+            <button id="mobileTherapyNext" type="button" aria-label="Next therapy"
+              class="flex h-9 w-9 items-center justify-center rounded-full border border-marigold/40 bg-marigold/20 text-sm text-marigold-lt active:scale-90 transition">→</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════ INTERACTIVE DARK ROOM SENSORY SANCTUARY ═══════ -->
+      <div id="darkroom" class="relative border-t border-white/10 bg-navy-deep py-20 lg:py-28">
+        <div class="mx-auto max-w-7xl px-6 lg:px-10">
+          <div class="relative overflow-hidden rounded-[2.25rem] border border-white/12 bg-[#060E18] shadow-[0_30px_90px_-20px_rgba(0,0,0,0.65)]">
+            <canvas id="sensoryCanvas" class="absolute inset-0 h-full w-full cursor-crosshair" data-cursor="CALM"></canvas>
+
+            <div class="pointer-events-none relative z-10 grid items-center gap-10 p-8 sm:p-12 lg:grid-cols-12 lg:p-16 min-h-[420px]">
+              <div class="lg:col-span-7">
+                <span class="inline-flex items-center gap-2 rounded-full border border-lavender/30 bg-lavender/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.22em] text-[#C2BDF5]">
+                  <span class="h-1.5 w-1.5 rounded-full bg-[#C2BDF5]"></span>
+                  <span data-i18n="darkRoomEyebrow">Interactive Experience</span>
+                </span>
+                <h3 class="mt-5 font-display text-[clamp(1.85rem,3.6vw,3rem)] font-medium leading-[1.12] text-white" data-i18n="darkRoomTitle">
+                  Feel the Calm of Our Dark Room
+                </h3>
+                <p class="mt-4 max-w-xl text-sm sm:text-base leading-relaxed text-white/65 font-light" data-i18n="darkRoomDesc">
+                  Gently move your cursor or tap inside this sanctuary space to create soft, slow-fading light ripples — inspired by how our Dark Room Therapy soothes sensory overload and invites quiet focus.
+                </p>
+
+                <div class="pointer-events-auto mt-7 flex flex-wrap items-center gap-2.5 sm:gap-3">
+                  <!-- Mobile-only Bloom Ripple Button -->
+                  <button id="mobileBloomBtn" type="button"
+                    class="inline-flex lg:hidden items-center gap-2 rounded-full border border-marigold/45 bg-marigold/20 px-4 py-2 text-xs font-bold text-marigold-lt backdrop-blur-sm active:scale-95 transition cursor-pointer">
+                    <span class="h-2 w-2 rounded-full bg-marigold-lt shadow-[0_0_8px_#F6CB6E]"></span>
+                    <span data-i18n="mobileBloomBtn">Send Calm Ripple</span>
+                  </button>
+                  <!-- Mobile-only Gyroscope Tilt Glow Button -->
+                  <button id="mobileTiltBtn" type="button" aria-pressed="false"
+                    class="inline-flex lg:hidden items-center gap-2 rounded-full border border-lavender/45 bg-lavender/15 px-4 py-2 text-xs font-semibold text-[#C2BDF5] backdrop-blur-sm active:scale-95 transition cursor-pointer">
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+                    <span id="mobileTiltText" data-i18n="mobileTiltBtn">Phone Tilt Glow</span>
+                  </button>
+                  <button id="fireflyToggle" type="button" aria-pressed="true"
+                    class="rounded-full border border-sage-lt/40 bg-sage/20 px-4 py-2 text-xs font-semibold text-sage-lt backdrop-blur-sm transition hover:bg-sage/35 active:scale-95 cursor-pointer"
+                    data-i18n="darkRoomModeBtn">Toggle Firefly Glow</button>
+                  <button id="sensoryClear" type="button"
+                    class="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold text-white/75 backdrop-blur-sm transition hover:bg-white/15 active:scale-95 cursor-pointer"
+                    data-i18n="darkRoomClear">Soft Reset</button>
+                  <span class="hidden lg:inline text-[11px] font-medium text-white/45 ml-1" data-i18n="darkRoomHint">Move cursor or tap softly inside</span>
+                </div>
+              </div>
+
+              <!-- Gentle Breathing Pacer (tappable with haptic pulse on mobile) -->
+              <div class="lg:col-span-5 flex flex-col items-center justify-center gap-4">
+                <button id="breathTapBtn" type="button" aria-label="Tap for gentle breathing pulse"
+                  class="pointer-events-auto breath-ring cursor-pointer active:scale-95 transition-transform focus:outline-none">
+                  <div class="breath-circle-outer" id="breathOuter"></div>
+                  <div class="breath-circle" id="breathInner"></div>
+                  <span class="relative z-10 h-3 w-3 rounded-full bg-marigold-lt shadow-[0_0_20px_#F6CB6E]"></span>
+                </button>
+                <p id="breathLabel" class="font-display italic text-lg text-white/85 tracking-wide" data-i18n="darkRoomBreathIn">
+                  Breathe in gently
+                </p>
+                <span class="lg:hidden text-[11px] font-medium text-white/45" data-i18n="mobileBreatheTap">Tap ring for gentle pulse</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Organic wave exit into Linen -->
+      <svg class="pointer-events-none block w-full h-10 sm:h-16 text-linen bg-navy-deep" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0,44 C320,8 680,76 1040,34 C1240,12 1360,30 1440,42 L1440,80 L0,80 Z" />
+      </svg>
+    </section>
+
+    <!-- ═══════ CHAPTER 02: INTERACTIVE CONDITIONS CONSTELLATION ═══════ -->
+    <section id="conditions" data-nav-theme="light" class="bg-linen py-24 lg:py-32">
+      <div class="mx-auto max-w-7xl px-6 lg:px-10">
+        <div class="max-w-2xl reveal-up">
+          <span class="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.22em] text-sage">
+            <span class="h-px w-8 bg-sage"></span>
+            <span data-i18n="conditionsEyebrow">Chapter 02 — Every Child Belongs</span>
+          </span>
+          <h2 class="mt-3 font-display text-[clamp(2rem,4.2vw,3.3rem)] font-medium leading-[1.12] text-navy" data-i18n="conditionsTitle">
+            Conditions We Specialize In
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-muted font-light" data-i18n="conditionsSubtitle">
+            Our expert team is trained and experienced in supporting children across a wide spectrum of developmental needs.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-8 lg:grid-cols-12 items-start">
+          <!-- Tactile Interactive Pills -->
+          <div class="lg:col-span-7 flex flex-wrap gap-3 sm:gap-4" role="tablist" aria-label="Conditions we support">
+            <button type="button" role="tab" aria-selected="true" data-cond="1"
+              class="cond-chip is-active inline-flex items-center gap-3 rounded-full border border-clay bg-white px-5 py-3.5 text-sm font-semibold text-navy shadow-soft cursor-pointer">
+              <span class="cond-chip-dot h-2.5 w-2.5 rounded-full bg-sage transition"></span>
+              <span data-i18n="cond1">Autism Spectrum Disorder (ASD)</span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" data-cond="2"
+              class="cond-chip inline-flex items-center gap-3 rounded-full border border-clay bg-white px-5 py-3.5 text-sm font-semibold text-navy shadow-soft hover:border-sage/50 cursor-pointer">
+              <span class="cond-chip-dot h-2.5 w-2.5 rounded-full bg-marigold transition"></span>
+              <span data-i18n="cond2">ADHD</span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" data-cond="3"
+              class="cond-chip inline-flex items-center gap-3 rounded-full border border-clay bg-white px-5 py-3.5 text-sm font-semibold text-navy shadow-soft hover:border-sage/50 cursor-pointer">
+              <span class="cond-chip-dot h-2.5 w-2.5 rounded-full bg-sky transition"></span>
+              <span data-i18n="cond3">Cerebral Palsy</span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" data-cond="4"
+              class="cond-chip inline-flex items-center gap-3 rounded-full border border-clay bg-white px-5 py-3.5 text-sm font-semibold text-navy shadow-soft hover:border-sage/50 cursor-pointer">
+              <span class="cond-chip-dot h-2.5 w-2.5 rounded-full bg-coral transition"></span>
+              <span data-i18n="cond4">Down Syndrome</span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" data-cond="5"
+              class="cond-chip inline-flex items-center gap-3 rounded-2xl border border-clay bg-white px-5 py-3 text-left text-sm font-semibold text-navy shadow-soft hover:border-sage/50 cursor-pointer">
+              <span class="cond-chip-dot h-2.5 w-2.5 shrink-0 rounded-full bg-lavender transition"></span>
+              <span>
+                <span class="block" data-i18n="cond5">IDD</span>
+                <small class="block text-[11px] font-normal opacity-75" data-i18n="cond5Sub">Intellectual & Developmental Disabilities</small>
+              </span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" data-cond="6"
+              class="cond-chip inline-flex items-center gap-3 rounded-full border border-clay bg-white px-5 py-3.5 text-sm font-semibold text-navy shadow-soft hover:border-sage/50 cursor-pointer">
+              <span class="cond-chip-dot h-2.5 w-2.5 rounded-full bg-rose transition"></span>
+              <span data-i18n="cond6">Speech Delayed Children</span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" data-cond="7"
+              class="cond-chip inline-flex items-center gap-3 rounded-2xl border border-clay bg-white px-5 py-3 text-left text-sm font-semibold text-navy shadow-soft hover:border-sage/50 cursor-pointer">
+              <span class="cond-chip-dot h-2.5 w-2.5 shrink-0 rounded-full bg-mint transition"></span>
+              <span>
+                <span class="block" data-i18n="cond7">GDD</span>
+                <small class="block text-[11px] font-normal opacity-75" data-i18n="cond7Sub">Global Developmental Delay</small>
+              </span>
+            </button>
+
+            <p class="w-full pt-2 text-xs font-medium text-muted/80" data-i18n="conditionsHint">
+              Select any condition to see how our therapies support your child.
+            </p>
+          </div>
+
+          <!-- Spring-Animated Care Pathway Companion Card (Desktop Side Panel) -->
+          <div class="hidden lg:block lg:col-span-5">
+            <div id="condDetailCard" class="rounded-[2rem] border border-clay bg-white p-8 sm:p-9 shadow-lift">
+              <span class="inline-block rounded-full bg-sage/10 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-sage" data-i18n="condDetailLabel">
+                Recommended Care Pathway
+              </span>
+              <h3 id="condDetailTitle" class="mt-4 font-display text-2xl sm:text-[1.8rem] text-navy leading-tight">
+                Autism Spectrum Disorder (ASD)
+              </h3>
+              <p id="condDetailBody" class="mt-4 text-sm sm:text-[15px] leading-[1.8] text-muted">
+                Structured, sensory-respectful support blending Sensory Integration, Speech & Language Therapy, Occupational Therapy, Special Education, and Dark Room Therapy to build comfort, communication, and social joy.
+              </p>
+              <div id="condDetailTags" class="mt-6 flex flex-wrap gap-2 pt-5 border-t border-clay/60"></div>
+              <a href="https://forms.gle/wFCbrRMV9Z961W7M7" target="_blank" rel="noopener noreferrer" data-magnetic
+                class="mt-7 inline-flex items-center gap-2 rounded-full bg-navy px-6 py-3 text-xs font-bold uppercase tracking-[0.14em] text-white transition hover:bg-sage">
+                <span data-i18n="condDetailCta">Discuss with Dr. Tripathi</span> →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ WORLD AUTISM AWARENESS DAY EVENT ═══════ -->
+    <section id="event" data-nav-theme="dark"
+      class="relative overflow-hidden bg-gradient-to-br from-navy via-[#13324A] to-[#1A4B4E] py-24 lg:py-32 text-white">
+      <div class="pointer-events-none absolute -top-24 left-1/3 h-80 w-80 rounded-full bg-marigold/15 blur-3xl" aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-7xl px-6 lg:px-10">
+        <div class="grid items-center gap-12 lg:grid-cols-12">
+          <div class="lg:col-span-5 reveal-up">
+            <span class="inline-flex items-center gap-2 rounded-full bg-marigold px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.2em] text-navy">
+              <span data-i18n="eventBadge">World Autism Awareness Day</span>
+            </span>
+            <h2 class="mt-6 font-display text-[clamp(2rem,4vw,3.3rem)] font-medium leading-[1.1] text-white" data-i18n="eventTitle">
+              Recent Event
+            </h2>
+            <p class="mt-5 text-base sm:text-lg leading-[1.85] text-white/78 font-light" data-i18n="eventDesc">
+              Garge Rehhaab Center proudly organized and participated in a special event to mark World Autism Awareness Day. The event brought together families, therapists, and the community to spread awareness, celebrate the unique abilities of children on the spectrum, and promote inclusion and understanding.
+            </p>
+          </div>
+
+          <!-- Tilted Editorial Print Frames (16:9 DSLR Photos) -->
+          <div class="lg:col-span-7 grid gap-6 sm:grid-cols-2 items-center">
+            <figure class="polaroid-card p-3 pb-4 rotate-0 sm:-rotate-2 cursor-pointer lightbox-trigger"
+              data-lightbox-src="./media/images/event1.jpeg"
+              data-lightbox-caption-key="eventCaption1"
+              data-cursor="VIEW" data-polaroid="-2" role="button" tabindex="0">
+              <div class="overflow-hidden rounded-xl bg-navy/10">
+                <img src="./media/images/event1.jpeg" alt="World Autism Awareness Day celebration at Garge Rehhaab Center"
+                  loading="lazy" decoding="async" class="aspect-video w-full object-cover" />
+              </div>
+              <figcaption class="mt-3 px-1 font-display italic text-xs text-ink/80" data-i18n="eventCaption1">
+                Families & therapists celebrating awareness together
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card p-3 pb-4 rotate-0 sm:rotate-2 sm:mt-10 cursor-pointer lightbox-trigger"
+              data-lightbox-src="./media/images/event2.JPG"
+              data-lightbox-caption-key="eventCaption2"
+              data-cursor="VIEW" data-polaroid="2" role="button" tabindex="0">
+              <div class="overflow-hidden rounded-xl bg-navy/10">
+                <img src="./media/images/event2.JPG" alt="Community gathering for World Autism Awareness Day"
+                  loading="lazy" decoding="async" class="aspect-video w-full object-cover" />
+              </div>
+              <figcaption class="mt-3 px-1 font-display italic text-xs text-ink/80" data-i18n="eventCaption2">
+                Community moments of inclusion and joy
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ FOUNDER & CERTIFICATIONS ═══════ -->
+    <section id="founder" data-nav-theme="light" class="bg-sage-mist py-24 lg:py-32">
+      <div class="mx-auto max-w-7xl px-6 lg:px-10">
+        <div class="grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
+          <!-- Warm Portrait -->
+          <div class="lg:col-span-5 reveal-up lg:sticky lg:top-28">
+            <div class="relative mx-auto max-w-sm lg:max-w-none">
+              <div class="arch-frame overflow-hidden border-[6px] border-white bg-white shadow-lift">
+                <img src="./media/images/founder-dr-vishal.jpeg" alt="Dr. Vishal Tripathi"
+                  loading="lazy" decoding="async"
+                  class="aspect-[2/3] w-full object-cover object-[center_22%] parallax-img" />
+              </div>
+              <div class="mt-5 inline-flex w-full items-center justify-center gap-2.5 rounded-2xl border border-marigold/40 bg-white px-5 py-3.5 text-center shadow-soft">
+                <svg class="h-5 w-5 shrink-0 text-marigold" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+                </svg>
+                <span class="text-xs font-bold text-navy" data-i18n="founderAward">Winner — Best Pediatric Therapist Award (2008)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Founder Bio + Certificates -->
+          <div class="lg:col-span-7">
+            <div class="reveal-up">
+              <span class="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.22em] text-sage">
+                <span class="h-px w-8 bg-sage"></span>
+                <span data-i18n="founderTitle">Meet the Founder</span>
+              </span>
+              <h2 class="mt-3 font-display text-[clamp(2.2rem,4.4vw,3.5rem)] font-medium leading-[1.08] text-navy">
+                Dr. Vishal Tripathi
+              </h2>
+              <p class="mt-3 text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-sage" data-i18n="founderCredentials">
+                BPT · MPT (Pediatrics, 1st Division) · Certified Autism Therapist
+              </p>
+              <p class="mt-6 text-base sm:text-lg leading-[1.85] text-muted" data-i18n="founderText">
+                Dr. Vishal Tripathi has dedicated over 18 years of his life to this noble cause. Holding a Bachelor's and a Master's degree in Physiotherapy (Pediatrics) with First Division from NIMS University, he is also a nationally recognized Certified Autism Therapist. His expertise has been further honed through workshops at the National Conference on Cerebral Palsy and the All India Association of Physiotherapists. A Life Member of the Indian Red Cross Society and winner of the Best Pediatric Therapist Award (2008), Dr. Tripathi's commitment to innovation and continuous learning sets the gold standard for pediatric rehabilitation in the region.
+              </p>
+            </div>
+
+            <!-- Interactive Certificates Grid -->
+            <div class="mt-12 border-t border-sage/20 pt-10 reveal-up">
+              <div class="flex flex-wrap items-baseline justify-between gap-2 mb-6">
+                <h3 class="font-sans text-xs font-bold uppercase tracking-[0.22em] text-navy" data-i18n="founderCertTitle">Degrees & Certifications</h3>
+                <span class="text-xs text-muted" data-i18n="founderCertHint">Click any certificate to view full size</span>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                <button type="button" data-cursor="VIEW"
+                  class="cert-card group overflow-hidden rounded-2xl border border-white bg-white text-left shadow-soft transition hover:-translate-y-1.5 hover:border-marigold hover:shadow-lift cursor-pointer lightbox-trigger"
+                  data-lightbox-group="certs"
+                  data-lightbox-src="./media/certificates/cert-nims-mpt-pediatrics.jpeg"
+                  data-lightbox-caption-key="cert1">
+                  <div class="overflow-hidden bg-sand">
+                    <img src="./media/certificates/cert-nims-mpt-pediatrics.jpeg" alt="MPT Pediatrics – NIMS University"
+                      loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
+                  </div>
+                  <span class="block p-3 text-[11px] font-semibold leading-snug text-ink" data-i18n="cert1">MPT Pediatrics – NIMS University</span>
+                </button>
+
+                <button type="button" data-cursor="VIEW"
+                  class="cert-card group overflow-hidden rounded-2xl border border-white bg-white text-left shadow-soft transition hover:-translate-y-1.5 hover:border-marigold hover:shadow-lift cursor-pointer lightbox-trigger"
+                  data-lightbox-group="certs"
+                  data-lightbox-src="./media/certificates/cert-allahabad-bpt.jpeg"
+                  data-lightbox-caption-key="cert2">
+                  <div class="overflow-hidden bg-sand">
+                    <img src="./media/certificates/cert-allahabad-bpt.jpeg" alt="BPT – Allahabad Agricultural Institute"
+                      loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
+                  </div>
+                  <span class="block p-3 text-[11px] font-semibold leading-snug text-ink" data-i18n="cert2">BPT – Allahabad Agricultural Institute</span>
+                </button>
+
+                <button type="button" data-cursor="VIEW"
+                  class="cert-card group overflow-hidden rounded-2xl border border-white bg-white text-left shadow-soft transition hover:-translate-y-1.5 hover:border-marigold hover:shadow-lift cursor-pointer lightbox-trigger"
+                  data-lightbox-group="certs"
+                  data-lightbox-src="./media/certificates/cert-cerebral-palsy-workshop.jpeg"
+                  data-lightbox-caption-key="cert3">
+                  <div class="overflow-hidden bg-sand">
+                    <img src="./media/certificates/cert-cerebral-palsy-workshop.jpeg" alt="NDT Workshop – CPCON 2010"
+                      loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
+                  </div>
+                  <span class="block p-3 text-[11px] font-semibold leading-snug text-ink" data-i18n="cert3">NDT Workshop – CPCON 2010</span>
+                </button>
+
+                <button type="button" data-cursor="VIEW"
+                  class="cert-card group overflow-hidden rounded-2xl border border-white bg-white text-left shadow-soft transition hover:-translate-y-1.5 hover:border-marigold hover:shadow-lift cursor-pointer lightbox-trigger"
+                  data-lightbox-group="certs"
+                  data-lightbox-src="./media/certificates/cert-aiap-cerebral-palsy.jpeg"
+                  data-lightbox-caption-key="cert4">
+                  <div class="overflow-hidden bg-sand">
+                    <img src="./media/certificates/cert-aiap-cerebral-palsy.jpeg" alt="CP Rehab Workshop – AIAP"
+                      loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
+                  </div>
+                  <span class="block p-3 text-[11px] font-semibold leading-snug text-ink" data-i18n="cert4">CP Rehab Workshop – AIAP</span>
+                </button>
+
+                <button type="button" data-cursor="VIEW"
+                  class="cert-card group overflow-hidden rounded-2xl border border-white bg-white text-left shadow-soft transition hover:-translate-y-1.5 hover:border-marigold hover:shadow-lift cursor-pointer lightbox-trigger"
+                  data-lightbox-group="certs"
+                  data-lightbox-src="./media/certificates/cert-indian-red-cross.jpeg"
+                  data-lightbox-caption-key="cert5">
+                  <div class="overflow-hidden bg-sand">
+                    <img src="./media/certificates/cert-indian-red-cross.jpeg" alt="Indian Red Cross Society – Life Member"
+                      loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover object-top transition duration-500 group-hover:scale-105" />
+                  </div>
+                  <span class="block p-3 text-[11px] font-semibold leading-snug text-ink" data-i18n="cert5">Indian Red Cross – Life Member</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ CHAPTER 04: STORIES FROM FAMILIES ═══════ -->
+    <section id="reviews" data-nav-theme="dark" class="relative bg-navy py-24 lg:py-32 text-white overflow-hidden">
+      <div class="pointer-events-none absolute top-0 right-0 h-96 w-96 rounded-full bg-sage/15 blur-3xl" aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-7xl px-6 lg:px-10">
+        <div class="max-w-2xl reveal-up">
+          <span class="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.22em] text-marigold-lt">
+            <span class="h-px w-8 bg-marigold-lt"></span>
+            <span data-i18n="reviewsEyebrow">Chapter 04 — Voices of Trust</span>
+          </span>
+          <h2 class="mt-3 font-display text-[clamp(2rem,4.2vw,3.4rem)] font-medium leading-[1.1] text-white" data-i18n="reviewsTitle">
+            What Families Say
+          </h2>
+          <p class="mt-4 text-base text-white/65 font-light" data-i18n="reviewsSubtitle">
+            Real words from the parents and families we have had the honor of supporting.
+          </p>
+        </div>
+
+        <div class="mt-14 grid gap-6 md:grid-cols-2">
+          <!-- Featured Quote -->
+          <article class="reveal-up md:col-span-2 rounded-[2rem] border border-white/12 bg-gradient-to-br from-navy-soft to-[#112436] p-8 sm:p-12">
+            <div class="text-marigold-lt text-lg tracking-[0.25em] mb-5" data-i18n="reviewsStars">★★★★★</div>
+            <blockquote class="font-display italic text-xl sm:text-2xl lg:text-[1.75rem] leading-[1.5] text-white/95" data-i18n="review1Text">
+              Words are not enough to explain how instrumental your efforts have been for the improvement of Harshvardhan in the last almost 21 months. Your diligent efforts are showing their effect. Keep going, Sir. We are with you in this journey.
+            </blockquote>
+            <footer class="mt-7 text-xs font-bold uppercase tracking-[0.2em] text-sage-lt" data-i18n="review1Name">Varun Harsh (Father)</footer>
+          </article>
+
+          <article class="reveal-up rounded-[2rem] border border-white/10 bg-navy-soft/85 p-8 flex flex-col justify-between transition hover:-translate-y-1 hover:border-white/20">
+            <div>
+              <div class="text-marigold-lt tracking-[0.2em] mb-4" data-i18n="reviewsStars">★★★★★</div>
+              <blockquote class="font-display italic text-lg leading-[1.65] text-white/85" data-i18n="review2Text">
+                I am also very grateful to you Sir! Vaibhav has now started sleeping better with the therapy you provided. We have seen so much progress.
+              </blockquote>
+            </div>
+            <footer class="mt-6 text-xs font-bold uppercase tracking-[0.18em] text-sage-lt" data-i18n="review2Name">Deepa Vaibhav (Mother)</footer>
+          </article>
+
+          <article class="reveal-up rounded-[2rem] border border-white/10 bg-navy-soft/85 p-8 flex flex-col justify-between transition hover:-translate-y-1 hover:border-white/20">
+            <div>
+              <div class="text-marigold-lt tracking-[0.2em] mb-4" data-i18n="reviewsStars">★★★★★</div>
+              <blockquote class="font-display italic text-lg leading-[1.65] text-white/85" data-i18n="review3Text">
+                I'm attached with the center for the last 3 years. Dr. Vishal is not only experienced and knowledgeable but dedicated and good natured. All these count a lot for rehabilitating a patient. I wish all the best and success.
+              </blockquote>
+            </div>
+            <footer class="mt-6 text-xs font-bold uppercase tracking-[0.18em] text-sage-lt" data-i18n="review3Name">Sandhya C Sen</footer>
+          </article>
+
+          <article class="reveal-up md:col-span-2 rounded-[2rem] border border-white/10 bg-navy-soft/65 p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="max-w-3xl">
+              <div class="text-marigold-lt tracking-[0.2em] mb-3" data-i18n="reviewsStars">★★★★★</div>
+              <blockquote class="font-display italic text-lg leading-[1.65] text-white/85" data-i18n="review4Text">
+                At Garge Rehhaab Center, I was impressed by the top-notch facilities. The spacious therapy rooms are well-equipped, and the serene environment promotes healing. The attentive staff ensure personalized care. A great place for recovery and wellness!
+              </blockquote>
+            </div>
+            <footer class="shrink-0 text-xs font-bold uppercase tracking-[0.18em] text-sage-lt" data-i18n="review4Name">Verified Parent (JustDial)</footer>
+          </article>
+        </div>
+
+        <!-- Verified Screenshot Filmstrip (Clickable Lightbox!) -->
+        <div class="mt-16 reveal-up">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-5">
+            <h3 class="text-xs font-bold uppercase tracking-[0.2em] text-white/75" data-i18n="reviewsGalleryTitle">Verified Screenshots from Google, JustDial & Parents</h3>
+            <span class="text-xs text-white/45" data-i18n="reviewsGalleryHint">Click any screenshot to read closely</span>
+          </div>
+
+          <div id="reviewsFilmstrip" class="filmstrip-scroll flex gap-4 overflow-x-auto pb-4 snap-x snap-mandatory">
+            <button type="button" data-cursor="VIEW" data-lightbox-group="reviews"
+              data-lightbox-src="./media/reviews/review-google-1.jpeg" data-lightbox-caption="Verified Google Review"
+              class="lightbox-trigger snap-start shrink-0 overflow-hidden rounded-2xl border border-white/10 bg-white/5 transition hover:-translate-y-1 hover:border-marigold/60 cursor-pointer">
+              <img src="./media/reviews/review-google-1.jpeg" alt="Verified Google review screenshot 1" loading="lazy" decoding="async" class="h-72 w-auto object-cover" />
+            </button>
+            <button type="button" data-cursor="VIEW" data-lightbox-group="reviews"
+              data-lightbox-src="./media/reviews/review-google-2.jpeg" data-lightbox-caption="Verified Google Review"
+              class="lightbox-trigger snap-start shrink-0 overflow-hidden rounded-2xl border border-white/10 bg-white/5 transition hover:-translate-y-1 hover:border-marigold/60 cursor-pointer">
+              <img src="./media/reviews/review-google-2.jpeg" alt="Verified Google review screenshot 2" loading="lazy" decoding="async" class="h-72 w-auto object-cover" />
+            </button>
+            <button type="button" data-cursor="VIEW" data-lightbox-group="reviews"
+              data-lightbox-src="./media/reviews/review-justdial-1.jpeg" data-lightbox-caption="Verified JustDial Review"
+              class="lightbox-trigger snap-start shrink-0 overflow-hidden rounded-2xl border border-white/10 bg-white/5 transition hover:-translate-y-1 hover:border-marigold/60 cursor-pointer">
+              <img src="./media/reviews/review-justdial-1.jpeg" alt="Verified JustDial review screenshot 1" loading="lazy" decoding="async" class="h-72 w-auto object-cover" />
+            </button>
+            <button type="button" data-cursor="VIEW" data-lightbox-group="reviews"
+              data-lightbox-src="./media/reviews/review-justdial-2.jpeg" data-lightbox-caption="Verified JustDial Review"
+              class="lightbox-trigger snap-start shrink-0 overflow-hidden rounded-2xl border border-white/10 bg-white/5 transition hover:-translate-y-1 hover:border-marigold/60 cursor-pointer">
+              <img src="./media/reviews/review-justdial-2.jpeg" alt="Verified JustDial review screenshot 2" loading="lazy" decoding="async" class="h-72 w-auto object-cover" />
+            </button>
+            <button type="button" data-cursor="VIEW" data-lightbox-group="reviews"
+              data-lightbox-src="./media/reviews/review-whatsapp-3.jpeg" data-lightbox-caption="Parent Appreciation Message"
+              class="lightbox-trigger snap-start shrink-0 overflow-hidden rounded-2xl border border-white/10 bg-white/5 transition hover:-translate-y-1 hover:border-marigold/60 cursor-pointer">
+              <img src="./media/reviews/review-whatsapp-3.jpeg" alt="Parent WhatsApp appreciation message" loading="lazy" decoding="async" class="h-72 w-auto object-cover" />
+            </button>
+          </div>
+
+          <!-- Mobile-only Review Swipe Progress Dots -->
+          <div class="mt-3 flex lg:hidden items-center justify-center gap-2" id="mobileReviewDots" aria-label="Review screenshots progress">
+            <span class="story-dot is-active" data-rdot="0"></span>
+            <span class="story-dot" data-rdot="1"></span>
+            <span class="story-dot" data-rdot="2"></span>
+            <span class="story-dot" data-rdot="3"></span>
+            <span class="story-dot" data-rdot="4"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soft wave back into Linen -->
+      <svg class="pointer-events-none block w-full h-10 sm:h-16 text-linen bg-navy -mb-px mt-12" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0,46 C280,12 620,76 980,38 C1200,16 1340,30 1440,42 L1440,80 L0,80 Z" />
+      </svg>
+    </section>
+
+    <!-- ═══════ CONTACT & VISIT US ═══════ -->
+    <section id="contact" data-nav-theme="light" class="bg-linen py-20 lg:py-28">
+      <div class="mx-auto max-w-7xl px-6 lg:px-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-up">
+          <div class="max-w-2xl">
+            <span class="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.22em] text-sage">
+              <span class="h-px w-8 bg-sage"></span>
+              <span data-i18n="contactEyebrow">We Are Here For You</span>
+            </span>
+            <h2 class="mt-3 font-display text-[clamp(2rem,4.2vw,3.4rem)] font-medium leading-[1.1] text-navy" data-i18n="contactTitle">Visit Us</h2>
+            <p class="mt-3 text-base text-muted font-light" data-i18n="contactSubtitle">We're here Monday to Saturday. Come meet the team and discuss your child's journey with us.</p>
+          </div>
+
+          <!-- Live IST Open/Closed Badge -->
+          <div id="clinicStatusBadge" class="inline-flex items-center gap-2.5 self-start md:self-auto rounded-full border border-clay bg-white px-4 py-2 text-xs font-bold text-navy shadow-soft">
+            <span id="clinicStatusDot" class="status-pulse h-2.5 w-2.5 rounded-full bg-emerald-500"></span>
+            <span id="clinicStatusText" data-i18n="statusClosed">Closed Now · Mon–Sat, 12–6 PM IST</span>
+          </div>
+        </div>
+
+        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+          <!-- Call -->
+          <a href="tel:+917055351375" class="reveal-up group rounded-3xl border border-clay bg-white p-7 shadow-soft transition hover:-translate-y-1.5 hover:border-sage hover:shadow-lift flex flex-col justify-between">
+            <div>
+              <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-navy/5 text-navy transition group-hover:bg-navy group-hover:text-white">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+              </span>
+              <h3 class="mt-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-navy" data-i18n="phoneLabel">Call Us</h3>
+              <p class="mt-2 font-display text-xl text-ink">+91 70553 51375</p>
+            </div>
+            <span class="mt-5 text-xs font-bold text-sage">+91 70553 51375 →</span>
+          </a>
+
+          <!-- WhatsApp Direct -->
+          <a href="https://wa.me/917055351375" target="_blank" rel="noopener noreferrer"
+            class="reveal-up group rounded-3xl border border-emerald-200 bg-emerald-50/60 p-7 shadow-soft transition hover:-translate-y-1.5 hover:border-emerald-400 hover:shadow-lift flex flex-col justify-between">
+            <div>
+              <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#25D366] text-white shadow-sm">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12.04 2a9.86 9.86 0 0 0-8.4 15.04L2 22l5.12-1.57A9.86 9.86 0 1 0 12.04 2Zm5.78 13.9c-.24.67-1.42 1.28-1.95 1.36-.5.08-1.13.11-1.82-.11a16.8 16.8 0 0 1-1.64-.6c-2.89-1.25-4.78-4.18-4.92-4.37-.15-.2-1.17-1.56-1.17-2.98 0-1.42.74-2.12 1-2.4.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.37 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.15.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.36Z" />
+                </svg>
+              </span>
+              <h3 class="mt-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-emerald-900" data-i18n="whatsappLabel">WhatsApp Direct</h3>
+              <p class="mt-2 text-sm text-emerald-900/75 leading-relaxed" data-i18n="whatsappText">Chat directly with the center for timings & consultations.</p>
+            </div>
+            <span class="mt-5 text-xs font-bold text-emerald-800" data-i18n="whatsappBtn">Start WhatsApp Chat</span>
+          </a>
+
+          <!-- Address -->
+          <a href="https://maps.google.com/?q=27.201323,77.948532" target="_blank" rel="noopener noreferrer"
+            class="reveal-up group rounded-3xl border border-clay bg-white p-7 shadow-soft transition hover:-translate-y-1.5 hover:border-sage hover:shadow-lift flex flex-col justify-between">
+            <div>
+              <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-sage/10 text-sage transition group-hover:bg-sage group-hover:text-white">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </span>
+              <h3 class="mt-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-navy" data-i18n="addressLabel">Our Address</h3>
+              <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="addressText">Next to Narayana Techno School, Vishwakarma Green, Pashchimpuri, Agra – 282007</p>
+            </div>
+            <span class="mt-5 text-xs font-bold text-sage"><span data-i18n="mapLabel">Open in Google Maps</span> →</span>
+          </a>
+
+          <!-- Hours & Social -->
+          <div class="reveal-up rounded-3xl border border-clay bg-white p-7 shadow-soft flex flex-col justify-between">
+            <div>
+              <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-marigold/15 text-amber-700">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </span>
+              <h3 class="mt-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-navy" data-i18n="hoursLabel">Clinic Hours</h3>
+              <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="hoursText">Monday – Saturday: 12:00 PM – 6:00 PM</p>
+              <p class="mt-1 text-sm font-semibold text-coral" data-i18n="hoursSun">Sunday: Closed</p>
+            </div>
+            <div class="mt-5 flex items-center gap-2.5 pt-4 border-t border-clay/60">
+              <a href="https://www.facebook.com/profile.php?id=61575889040955" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+                class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#1877F2] text-white transition hover:scale-110">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" /></svg>
+              </a>
+              <a href="https://www.instagram.com/gargerehhaabcenter?igsh=aWZraXJzM2dhYm5o" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+                class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[#f09433] via-[#dc2743] to-[#bc1888] text-white transition hover:scale-110">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" /><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" /></svg>
+              </a>
+              <a href="https://youtube.com/@gargerehhaabcenter?si=SjuJmBW84a6C2xUA" target="_blank" rel="noopener noreferrer" aria-label="YouTube"
+                class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#FF0000] text-white transition hover:scale-110">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 001.95-1.97A29 29 0 0023 12a29 29 0 00-.46-5.58z" /><polygon points="9.75 15.02 15.5 12 9.75 8.98" fill="white" /></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed -->
+        <div class="mt-8 reveal-up overflow-hidden rounded-[2rem] border border-clay bg-white shadow-lift">
+          <iframe src="https://maps.google.com/maps?q=27.201323,77.948532&z=16&output=embed"
+            class="block h-[300px] sm:h-[400px] w-full border-0" allowfullscreen loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Garge Rehhaab Center Location"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- ═══════ FOOTER ═══════ -->
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <img src="./src/assets/logo.jpg" alt="Garge Rehhaab Center" class="footer-logo" />
-        <p data-i18n="footerTagline">Empowering every child to reach their potential since 2005.</p>
-      </div>
-      <div class="footer-col">
-        <h5 data-i18n="footerLinks">Quick Links</h5>
-        <a href="#mission" data-i18n="navMission">Mission</a>
-        <a href="#services" data-i18n="navServices">Services</a>
-        <a href="#conditions" data-i18n="navConditions">We Help</a>
-        <a href="#founder" data-i18n="navFounder">Founder</a>
-        <a href="#reviews" data-i18n="navReviews">Reviews</a>
-      </div>
-      <div class="footer-col">
-        <h5 data-i18n="footerContact">Contact</h5>
-        <p>+91 70553 51375</p>
-        <p>Mon–Sat · 12 PM – 6 PM</p>
-        <p>Pashchimpuri, Agra</p>
-        <div class="footer-social">
-          <a href="https://www.facebook.com/profile.php?id=61575889040955" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
-            </svg>
-          </a>
-          <a href="https://www.instagram.com/gargerehhaabcenter?igsh=aWZraXJzM2dhYm5o" target="_blank" rel="noopener noreferrer"
-            aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
-            </svg>
-          </a>
-          <a href="https://youtube.com/@gargerehhaabcenter?si=SjuJmBW84a6C2xUA" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-              <path
-                d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 001.95-1.97A29 29 0 0023 12a29 29 0 00-.46-5.58z">
-              </path>
-              <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"></polygon>
-            </svg>
+  <footer data-nav-theme="dark" class="bg-navy-deep text-white pt-16 pb-24 lg:pb-10">
+    <div class="mx-auto max-w-7xl px-6 lg:px-10">
+      <div class="grid gap-12 pb-12 border-b border-white/10 md:grid-cols-12">
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-3.5">
+            <img src="./src/assets/logo.jpg" alt="Garge Rehhaab Center" class="h-12 w-12 rounded-full object-cover ring-2 ring-white/20" />
+            <div>
+              <p class="font-display text-xl font-medium text-white">Garge Rehhaab Center</p>
+              <p class="text-[11px] uppercase tracking-[0.2em] text-sage-lt">Agra · Est. 2005</p>
+            </div>
+          </div>
+          <p class="mt-5 max-w-sm text-sm leading-relaxed text-white/60" data-i18n="footerTagline">
+            Empowering every child to reach their potential since 2005.
+          </p>
+        </div>
+
+        <div class="md:col-span-3">
+          <h4 class="font-sans text-[11px] font-bold uppercase tracking-[0.22em] text-white/45 mb-4" data-i18n="footerLinks">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm text-white/75">
+            <li><a href="#mission" class="hover:text-marigold-lt transition" data-i18n="navMission">Philosophy</a></li>
+            <li><a href="#services" class="hover:text-marigold-lt transition" data-i18n="navServices">Therapies</a></li>
+            <li><a href="#conditions" class="hover:text-marigold-lt transition" data-i18n="navConditions">We Help</a></li>
+            <li><a href="#founder" class="hover:text-marigold-lt transition" data-i18n="navFounder">Founder</a></li>
+            <li><a href="#reviews" class="hover:text-marigold-lt transition" data-i18n="navReviews">Stories</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col justify-between gap-6">
+          <div>
+            <h4 class="font-sans text-[11px] font-bold uppercase tracking-[0.22em] text-white/45 mb-4" data-i18n="footerContact">Contact</h4>
+            <p class="text-sm text-white/80 font-medium">+91 70553 51375</p>
+            <p class="mt-1.5 text-sm text-white/65" data-i18n="footerHoursShort">Mon–Sat · 12 PM – 6 PM</p>
+            <p class="mt-1 text-sm text-white/65" data-i18n="footerLocationShort">Pashchimpuri, Agra</p>
+          </div>
+          <a href="#hero" data-magnetic class="self-start inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-xs font-semibold text-white/85 transition hover:border-marigold-lt hover:text-marigold-lt">
+            <span data-i18n="footerBackTop">Back to top</span> ↑
           </a>
         </div>
       </div>
-    </div>
-    <div class="footer-bottom">
-      <p data-i18n="footerCopy">© 2025 Garge Rehhaab Center. All rights reserved.</p>
+
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/55">
+        <p data-i18n="footerCopy">© 2026 Garge Rehhaab Center. All rights reserved.</p>
+        <p class="font-display italic text-white/45">Small steps. Infinite worlds.</p>
+      </div>
     </div>
   </footer>
 
-    <!-- Mobile sticky CTA bar — hidden on desktop via CSS -->
-    <div class="mobile-cta-bar">
-      <a href="tel:+917055351375" class="cta-call">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-        </svg>
-        <span>Call Now</span>
+  <!-- ═══════ MOBILE-ONLY FLOATING CHAPTER PROGRESS PILL ═══════ -->
+  <button id="mobileChapterPill" type="button" aria-label="Open chapter quick jump menu"
+    class="mobile-chapter-pill fixed right-4 z-30 flex lg:hidden items-center gap-2 rounded-full border border-white/15 bg-navy/90 pl-2 pr-3.5 py-1.5 text-[11px] font-semibold text-white shadow-lift backdrop-blur-xl active:scale-95 transition">
+    <svg class="h-6 w-6 -rotate-90" viewBox="0 0 28 28" aria-hidden="true">
+      <circle cx="14" cy="14" r="11" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="2.5" />
+      <circle id="mobileProgressRing" cx="14" cy="14" r="11" fill="none" stroke="#F6CB6E" stroke-width="2.5"
+        stroke-linecap="round" stroke-dasharray="69.12" stroke-dashoffset="69.12" />
+    </svg>
+    <span id="mobileChapterLabel" class="tracking-wide" data-i18n="mobileChapHero">Welcome</span>
+  </button>
+
+  <!-- ═══════ MOBILE-ONLY QUICK JUMP CHAPTER SHEET ═══════ -->
+  <div id="chapterSheetBackdrop" class="mobile-sheet-backdrop lg:hidden"></div>
+  <div id="chapterSheetPanel" role="dialog" aria-modal="true" aria-label="Quick jump chapters"
+    class="mobile-sheet-panel lg:hidden bg-navy-deep text-white px-5 pt-3 border-t border-white/12 shadow-2xl">
+    <div class="mx-auto mb-4 h-1.5 w-11 rounded-full bg-white/25" data-sheet-handle="chapter"></div>
+    <div class="flex items-center justify-between mb-4">
+      <h3 class="font-display text-xl text-white" data-i18n="mobileQuickJump">Jump to Chapter</h3>
+      <button id="chapterSheetClose" type="button" class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-white/85" data-i18n="mobileSheetClose">Close</button>
+    </div>
+    <div class="grid grid-cols-2 gap-2.5">
+      <a href="#hero" class="chapter-jump-link rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-medium active:bg-sage/30" data-i18n="mobileChapHero">Welcome</a>
+      <a href="#mission" class="chapter-jump-link rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-medium active:bg-sage/30" data-i18n="mobileChapMission">Philosophy</a>
+      <a href="#about" class="chapter-jump-link rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-medium active:bg-sage/30" data-i18n="mobileChapAbout">About Us</a>
+      <a href="#services" class="chapter-jump-link rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-medium active:bg-sage/30" data-i18n="mobileChapServices">7 Therapies</a>
+      <a href="#darkroom" class="chapter-jump-link rounded-2xl border border-lavender/25 bg-lavender/10 px-4 py-3 text-sm font-medium text-[#C2BDF5] active:bg-lavender/25" data-i18n="mobileChapDarkRoom">Dark Room</a>
+      <a href="#conditions" class="chapter-jump-link rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-medium active:bg-sage/30" data-i18n="mobileChapConditions">We Help</a>
+      <a href="#event" class="chapter-jump-link rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-medium active:bg-sage/30" data-i18n="mobileChapEvent">Events</a>
+      <a href="#founder" class="chapter-jump-link rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-medium active:bg-sage/30" data-i18n="mobileChapFounder">Founder</a>
+      <a href="#reviews" class="chapter-jump-link rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-medium active:bg-sage/30" data-i18n="mobileChapReviews">Stories</a>
+      <a href="#contact" class="chapter-jump-link rounded-2xl border border-marigold/35 bg-marigold/15 px-4 py-3 text-sm font-semibold text-marigold-lt active:bg-marigold/30" data-i18n="mobileChapContact">Visit Us</a>
+    </div>
+  </div>
+
+  <!-- ═══════ MOBILE-ONLY CONDITION CARE PATHWAY BOTTOM SHEET ═══════ -->
+  <div id="condSheetBackdrop" class="mobile-sheet-backdrop lg:hidden"></div>
+  <div id="condSheetPanel" role="dialog" aria-modal="true" aria-labelledby="condSheetTitle"
+    class="mobile-sheet-panel lg:hidden bg-linen text-ink px-6 pt-3 border-t border-clay shadow-2xl">
+    <div class="mx-auto mb-4 h-1.5 w-11 rounded-full bg-navy/20" data-sheet-handle="cond"></div>
+    <div class="flex items-start justify-between gap-3">
+      <span class="inline-block rounded-full bg-sage/10 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-sage" data-i18n="condDetailLabel">Recommended Care Pathway</span>
+      <button id="condSheetClose" type="button" class="shrink-0 rounded-full bg-sand px-3 py-1 text-xs font-bold text-navy" data-i18n="mobileSheetClose">Close</button>
+    </div>
+    <h3 id="condSheetTitle" class="mt-4 font-display text-2xl text-navy leading-tight"></h3>
+    <p id="condSheetBody" class="mt-3 text-sm leading-relaxed text-muted"></p>
+    <div id="condSheetTags" class="mt-5 flex flex-wrap gap-2 pt-4 border-t border-clay/70"></div>
+    <div class="mt-6 grid grid-cols-2 gap-3">
+      <a href="https://wa.me/917055351375" target="_blank" rel="noopener noreferrer"
+        class="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#25D366] px-4 py-3.5 text-xs font-bold text-navy-deep">
+        <span data-i18n="mobileWhatsApp">WhatsApp</span>
       </a>
-      <a href="https://forms.gle/wFCbrRMV9Z961W7M7" target="_blank" rel="noopener noreferrer" class="cta-book">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect>
-          <line x1="16" x2="16" y1="2" y2="6"></line>
-          <line x1="8" x2="8" y1="2" y2="6"></line>
-          <line x1="3" x2="21" y1="10" y2="10"></line>
-        </svg>
-        <span>Book Visit</span>
+      <a href="https://forms.gle/wFCbrRMV9Z961W7M7" target="_blank" rel="noopener noreferrer"
+        class="inline-flex items-center justify-center gap-2 rounded-2xl bg-navy px-4 py-3.5 text-xs font-bold text-white">
+        <span data-i18n="condDetailCta">Discuss with Dr. Tripathi</span>
       </a>
     </div>
+  </div>
 
-    <script type="module" src="./src/main.js"></script>
+  <!-- ═══════ MOBILE STICKY CTA BAR ═══════ -->
+  <div class="mobile-cta-safe fixed bottom-0 inset-x-0 z-40 flex lg:hidden items-center gap-2 border-t border-white/10 bg-navy-deep/95 px-3 pt-2.5 backdrop-blur-xl">
+    <a href="tel:+917055351375"
+      class="relative flex-1 inline-flex items-center justify-center gap-1.5 rounded-2xl bg-sage py-3 text-xs font-bold text-white active:scale-95 transition">
+      <span id="mobileOpenDot" class="hidden absolute top-2 right-2.5 h-2 w-2 rounded-full bg-emerald-300 shadow-[0_0_8px_#6EE7B7]" aria-hidden="true"></span>
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+      <span data-i18n="mobileCall">Call</span>
+    </a>
+    <a href="https://wa.me/917055351375" target="_blank" rel="noopener noreferrer"
+      class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-2xl bg-[#25D366] py-3 text-xs font-bold text-navy-deep active:scale-95 transition">
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.86 9.86 0 0 0-8.4 15.04L2 22l5.12-1.57A9.86 9.86 0 1 0 12.04 2Z" /></svg>
+      <span data-i18n="mobileWhatsApp">WhatsApp</span>
+    </a>
+    <a href="https://forms.gle/wFCbrRMV9Z961W7M7" target="_blank" rel="noopener noreferrer"
+      class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-2xl bg-marigold py-3 text-xs font-bold text-navy active:scale-95 transition">
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="4" rx="2" /><line x1="16" x2="16" y1="2" y2="6" /><line x1="8" x2="8" y1="2" y2="6" /><line x1="3" x2="21" y1="10" y2="10" /></svg>
+      <span data-i18n="mobileBook">Book Visit</span>
+    </a>
+  </div>
+
+  <!-- ═══════ ACCESSIBLE SPRING LIGHTBOX DIALOG ═══════ -->
+  <div id="lightbox" class="lightbox-modal p-4 sm:p-8" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <button id="lightboxClose" type="button" data-i18n-aria="lightboxClose" aria-label="Close preview"
+      class="absolute top-5 right-5 z-20 flex h-12 w-12 items-center justify-center rounded-full border border-white/20 bg-white/10 text-xl text-white backdrop-blur-md transition hover:bg-white/25 cursor-pointer">✕</button>
+
+    <button id="lightboxPrev" type="button" data-i18n-aria="lightboxPrev" aria-label="Previous image"
+      class="hidden absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 flex h-12 w-12 items-center justify-center rounded-full border border-white/20 bg-white/10 text-xl text-white backdrop-blur-md transition hover:bg-white/25 cursor-pointer">←</button>
+
+    <button id="lightboxNext" type="button" data-i18n-aria="lightboxNext" aria-label="Next image"
+      class="hidden absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 flex h-12 w-12 items-center justify-center rounded-full border border-white/20 bg-white/10 text-xl text-white backdrop-blur-md transition hover:bg-white/25 cursor-pointer">→</button>
+
+    <figure class="relative flex max-w-5xl flex-col items-center gap-4">
+      <img id="lightboxImg" src="" alt="" class="max-h-[78vh] w-auto rounded-2xl shadow-2xl object-contain" />
+      <figcaption class="flex items-center gap-3 text-center text-sm text-white/85">
+        <span id="lightboxCaption"></span>
+        <span id="lightboxCounter" class="hidden rounded-full bg-white/10 px-2.5 py-0.5 text-xs font-mono text-marigold-lt"></span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
 </body>
 
 </html>
